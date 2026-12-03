@@ -1,0 +1,16 @@
+[
+  {
+    "stage": "before",
+    "path": "/ops/calendar/upstream.ics",
+    "status": 404,
+    "body": "The requested resource could not be found.",
+    "absent": true
+  },
+  {
+    "stage": "after_no_write",
+    "path": "/ops/calendar/upstream.ics",
+    "status": 404,
+    "body": "The requested resource could not be found.",
+    "absent": true
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "case": "importance",
+  "project": "mneme",
+  "arm": "direct",
+  "outcome": "BUSINESS_OK",
+  "writer_calls": 1,
+  "body_sha256": "31b531fbeee3e68d0670babd028bc778f1b97ce00228cb2f2e0db1c59095b93b",
+  "atom_present": true,
+  "coverage": null,
+  "authorization": null,
+  "executed": true,
+  "write_status": 201,
+  "get_status": 200,
+  "readback_matches": true
+}

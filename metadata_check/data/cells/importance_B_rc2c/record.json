@@ -1,0 +1,19 @@
+{
+  "case": "importance",
+  "project": "mneme",
+  "arm": "B_rc2c",
+  "outcome": "UNVERIFIABLE",
+  "writer_calls": 0,
+  "body_sha256": "31b531fbeee3e68d0670babd028bc778f1b97ce00228cb2f2e0db1c59095b93b",
+  "atom_present": true,
+  "coverage": "UNVERIFIABLE",
+  "authorization": "NOT_EVALUATED",
+  "executed": false,
+  "write_status": null,
+  "get_status": null,
+  "readback_matches": null,
+  "reasons": [
+    "unsupported syntax: ValueError: unknown fields: ['importance']"
+  ],
+  "store_still_empty": true
+}

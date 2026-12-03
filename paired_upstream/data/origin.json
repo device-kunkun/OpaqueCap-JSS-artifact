@@ -1,0 +1,11 @@
+{
+  "batch": "batch_20261126T184948645097Z",
+  "batch_records": "7a35b739e2b3688c03d1404e39361f362867f84656b3ad7b3cdfff7e375652d4",
+  "batch_roster": "2a3913afbb954b0d933b15abf6bc943077087d6585a4b8fac589555afad9432b",
+  "mneme_commit": "cecd2b5614d3fdfe78363bce1b38e500931fd00c",
+  "new_method_freeze": "d5223ac346cf950e599b20d747078c62d04500ccdee0c58368ccbee6257fc747",
+  "old_method_freeze": "49fce08ddb1ae618a1d5eafd5042026de5292432ec7830572ca0ca7be575b5a6",
+  "radicale_commit": "d2ca557a6270b6a3a510572372f794df27cb9b89",
+  "rerun_freeze": "0449b5ae5a7be7dfc4ea09054161f51cd040de83bf337ac77ceba0d0a9671d7b",
+  "rerun_protocol": "102cbf6c30897349d967a0c34a7fdc8d42e62017badf9382eb7352249b770f40"
+}

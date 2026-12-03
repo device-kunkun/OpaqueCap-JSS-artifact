@@ -1,0 +1,9 @@
+{
+  "batch": "batch_20261125T165114964684Z",
+  "upstream": "https://github.com/slow-stack/mneme",
+  "revision": "cecd2b5614d3fdfe78363bce1b38e500931fd00c",
+  "freeze_sha256": "49fce08ddb1ae618a1d5eafd5042026de5292432ec7830572ca0ca7be575b5a6",
+  "records_sha256": "99edfba34ec54c2c1a1741e7a68ed47d62f3e01f776418222f57fa96c59d4594",
+  "runner_sha256": "c1664c02b924a28b2d5437edac864addadef9590d15b4a425a00310d0d200374",
+  "profile_sha256": "fa01be80d2a5547fa5651fca61f5b1b94b024308adde0793fc01bae238492ff9"
+}

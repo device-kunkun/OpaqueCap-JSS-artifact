@@ -1,0 +1,13 @@
+{
+  "allowed_roles": [
+    "content"
+  ],
+  "original_preparation_sha256": "2f683751d16a67fd8b0de4dcf04a73e4a6a192466c4057ff6f7370c702b22c0d",
+  "original_role_projection": {
+    "@content-type": "cbdcc4a826cb5ba19b3e47d4bc871f4385d8d06d16b21e5c7cec4a6f0ad9866f",
+    "content": "76e20c4bfa9e7c8e0860e7ec5c99b2ca20126856135fe6c754143cd0dd3c976b",
+    "title": "f705c6227051b63fbd5400391c68fbaeff6f6decc66214f50cb8491bcbe6fce2",
+    "type": "47718710d4174e4b2a4a3867c3f62b6f7b0b3c63c992d61fdaf2533cde86acc8"
+  },
+  "protected_value": "76e20c4bfa9e7c8e0860e7ec5c99b2ca20126856135fe6c754143cd0dd3c976b"
+}

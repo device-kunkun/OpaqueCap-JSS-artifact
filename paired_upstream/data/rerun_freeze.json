@@ -1,0 +1,48 @@
+{
+  "locked_utc": "2026-11-26T18:49:44.556801+00:00",
+  "inputs": {
+    "roster_sha256": "2a3913afbb954b0d933b15abf6bc943077087d6585a4b8fac589555afad9432b",
+    "prior_method_freeze": "d5223ac346cf950e599b20d747078c62d04500ccdee0c58368ccbee6257fc747",
+    "old_method_freeze": "49fce08ddb1ae618a1d5eafd5042026de5292432ec7830572ca0ca7be575b5a6",
+    "code": "b75994b7667dc481810f11d5ae53651a61d8a3a933f7ee6ad6e7035fac58df9f",
+    "protocol": "102cbf6c30897349d967a0c34a7fdc8d42e62017badf9382eb7352249b770f40",
+    "audit": "7f66cb916e9d83eed7fcd9c2bf9b11e01f2282b20db83495371c8f5fad16d992",
+    "prior_records": "09e2b930df98423b256044a092c0f28e5190e5fc095e11abef7f57097be1e49a",
+    "arms": [
+      "direct",
+      "old_own",
+      "old_c2",
+      "old_oc",
+      "new_c2",
+      "new_oc"
+    ],
+    "case_ids": [
+      "H-M01",
+      "H-M02",
+      "H-M03",
+      "H-M04",
+      "H-M05",
+      "H-M06",
+      "H-M07",
+      "H-M08",
+      "H-M09",
+      "H-M10",
+      "H-R01",
+      "H-R02",
+      "H-R03",
+      "H-R04",
+      "H-R05",
+      "H-R06",
+      "H-R07",
+      "H-R08",
+      "H-R09",
+      "H-R10"
+    ],
+    "versions": {
+      "Radicale": "3.8.3",
+      "python-dateutil": "2.9.0.post0",
+      "requests": "2.34.2",
+      "vobject": "0.9.9"
+    }
+  }
+}

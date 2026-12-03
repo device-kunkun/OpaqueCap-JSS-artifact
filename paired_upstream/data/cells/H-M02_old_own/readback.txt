@@ -1,0 +1,1 @@
+{"id":"312bf1dd-c5f4-43ea-ae97-b87f5d77489b","type":"project","title":"记忆插件","content":"SQLite 全文检索","tags":[],"importance":3,"source":"manual","created_at":"2026-11-26T18:49:54.898Z","updated_at":"2026-11-26T18:49:54.898Z"}

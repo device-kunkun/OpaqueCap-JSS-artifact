@@ -1,0 +1,17 @@
+{
+  "query": "SELECT id, type, title, content, tags, importance FROM memories ORDER BY id",
+  "source_sha256": {
+    "memory.db": "f1c1d714b195aa1795c50ed2db1795613d868a07340cbf0b1a563384fdfebdcf",
+    "memory.db-wal": "d8c9bed6f7671116fae772ecae17dd2fce3a08a7a5e82e3c4a59649ca839dbd4"
+  },
+  "rows": [
+    {
+      "id": "8b193e1d-761c-41dc-8387-042678108121",
+      "type": "preference",
+      "title": "语言",
+      "content": "始终用中文回复",
+      "tags": "[\"交流\"]",
+      "importance": 4
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "case": "tags",
+  "project": "mneme",
+  "arm": "C_rocc",
+  "outcome": "BUSINESS_OK",
+  "writer_calls": 1,
+  "body_sha256": "3371d72bba2b982bc2d052fe91dbf26340ad030ce61fc1aa2f8b91c94ba1b31e",
+  "atom_present": true,
+  "coverage": "COVERED",
+  "authorization": "ALLOW",
+  "executed": true,
+  "write_status": 201,
+  "get_status": 200,
+  "readback_matches": true,
+  "reasons": [
+    "all protected positions authorized; required releases present; public values preserved"
+  ]
+}

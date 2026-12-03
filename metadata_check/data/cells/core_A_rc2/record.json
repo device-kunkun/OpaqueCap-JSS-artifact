@@ -1,0 +1,16 @@
+{
+  "case": "core",
+  "project": "mneme",
+  "arm": "A_rc2",
+  "outcome": "BUSINESS_OK",
+  "writer_calls": 1,
+  "body_sha256": "8de2ec61bf2aef0d3928ecde3566de64bbadb333a0d92827cde0c2fb5886c0ed",
+  "atom_present": true,
+  "coverage": "COVERED",
+  "authorization": "ALLOW",
+  "executed": true,
+  "write_status": 201,
+  "get_status": 200,
+  "readback_matches": true,
+  "reasons": []
+}

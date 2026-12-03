@@ -1,0 +1,923 @@
+[
+  {
+    "allowed": {
+      "content": "X"
+    },
+    "atom": "存储层使用 node:sqlite",
+    "body_sha256": "092e4111cfd56c225d687a7c5af21e492c982de016fdf9072a3112598f44b705",
+    "case": "H-M01",
+    "ctype": "application/json",
+    "expected": {
+      "content": "存储层使用 node:sqlite",
+      "importance": 4,
+      "tags": [
+        "存储"
+      ],
+      "title": "采用 SQLite",
+      "type": "decision"
+    },
+    "input_file": "inputs/H-M01.json",
+    "line": 553,
+    "method": "POST",
+    "path": "/memories",
+    "project": "mneme",
+    "required": {
+      "content": "X"
+    },
+    "same_structure_dev": [
+      "M01"
+    ],
+    "source": "dsh-mneme/README.md",
+    "source_sha256": "33a4ebb73cf93e309f25a1a76b0900ff09975648b3c1478e5592b0ba767af3e6",
+    "source_tier": "separate_upstream_file",
+    "structure_digest": "365a1ec002df2ee9cffba4bce5a4ae27047f05ba74fa5e16260de3453aa831b7"
+  },
+  {
+    "allowed": {
+      "content": "X"
+    },
+    "atom": "SQLite 全文检索",
+    "body_sha256": "f41a76540ce1b7c4d7d18dd1d3b73234be24232291ffae97d907a076af279300",
+    "case": "H-M02",
+    "ctype": "application/json",
+    "expected": {
+      "content": "SQLite 全文检索",
+      "title": "记忆插件",
+      "type": "project"
+    },
+    "input_file": "inputs/H-M02.json",
+    "line": 269,
+    "method": "POST",
+    "path": "/memories",
+    "project": "mneme",
+    "required": {
+      "content": "X"
+    },
+    "same_structure_dev": [
+      "M02"
+    ],
+    "source": "dsh-mneme/test/standalone-api.test.js",
+    "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+    "source_tier": "same_file_new_request",
+    "structure_digest": "ef36e972e605ae176b268fee4c8156caba7333a88dca08f01237ba243d5948d4"
+  },
+  {
+    "allowed": {
+      "content": "X"
+    },
+    "atom": "无标注版本",
+    "body_sha256": "69a0e2fb44ea5cd168a5db5efe5394c4347d893330f4df0e6bd6c93e584f0360",
+    "case": "H-M03",
+    "ctype": "application/json",
+    "expected": {
+      "content": "无标注版本",
+      "title": "迁移",
+      "type": "decision"
+    },
+    "input_file": "inputs/H-M03.json",
+    "line": 481,
+    "method": "POST",
+    "path": "/memories",
+    "project": "mneme",
+    "required": {
+      "content": "X"
+    },
+    "same_structure_dev": [
+      "M02"
+    ],
+    "source": "dsh-mneme/test/standalone-api.test.js",
+    "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+    "source_tier": "same_file_new_request",
+    "structure_digest": "ef36e972e605ae176b268fee4c8156caba7333a88dca08f01237ba243d5948d4"
+  },
+  {
+    "allowed": {
+      "content": "X"
+    },
+    "atom": "选定 SQLite 单文件库",
+    "body_sha256": "0110e1b2a7c28919b51659e45672b301d585b4a63d4d0ffd3d54b9feb7cfa6a9",
+    "case": "H-M04",
+    "ctype": "application/json",
+    "expected": {
+      "content": "选定 SQLite 单文件库",
+      "importance": 5,
+      "title": "核心决策",
+      "type": "decision"
+    },
+    "input_file": "inputs/H-M04.json",
+    "line": 585,
+    "method": "POST",
+    "path": "/memories",
+    "project": "mneme",
+    "required": {
+      "content": "X"
+    },
+    "same_structure_dev": [
+      "M03"
+    ],
+    "source": "dsh-mneme/test/standalone-api.test.js",
+    "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+    "source_tier": "same_file_new_request",
+    "structure_digest": "e8903d6cd005360bc879d74912477b1ad40f97aecd4bd419a98dfe497cf91a3e"
+  },
+  {
+    "allowed": {
+      "content": "X"
+    },
+    "atom": "回复默认用中文",
+    "body_sha256": "ee8dc4b7c840a0795f50cc3ea206b0d61f6d158f570eb0cde8bda5b1fa4bdee2",
+    "case": "H-M05",
+    "ctype": "application/json",
+    "expected": {
+      "content": "回复默认用中文",
+      "importance": 4,
+      "title": "默认中文",
+      "type": "preference"
+    },
+    "input_file": "inputs/H-M05.json",
+    "line": 586,
+    "method": "POST",
+    "path": "/memories",
+    "project": "mneme",
+    "required": {
+      "content": "X"
+    },
+    "same_structure_dev": [
+      "M03"
+    ],
+    "source": "dsh-mneme/test/standalone-api.test.js",
+    "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+    "source_tier": "same_file_new_request",
+    "structure_digest": "e8903d6cd005360bc879d74912477b1ad40f97aecd4bd419a98dfe497cf91a3e"
+  },
+  {
+    "allowed": {
+      "content": "X"
+    },
+    "atom": "小事一桩",
+    "body_sha256": "281c4f7ec02f26f3eecf90734af5480e0d8edd9c8ebe2375cafd7dfebc7418f4",
+    "case": "H-M06",
+    "ctype": "application/json",
+    "expected": {
+      "content": "小事一桩",
+      "importance": 3,
+      "title": "低重要",
+      "type": "decision"
+    },
+    "input_file": "inputs/H-M06.json",
+    "line": 612,
+    "method": "POST",
+    "path": "/memories",
+    "project": "mneme",
+    "required": {
+      "content": "X"
+    },
+    "same_structure_dev": [
+      "M03"
+    ],
+    "source": "dsh-mneme/test/standalone-api.test.js",
+    "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+    "source_tier": "same_file_new_request",
+    "structure_digest": "e8903d6cd005360bc879d74912477b1ad40f97aecd4bd419a98dfe497cf91a3e"
+  },
+  {
+    "allowed": {
+      "content": "X"
+    },
+    "atom": "大事记",
+    "body_sha256": "4b7e2850ba0fe9f168744f09a8e70c186b8e497569efff4e0e16898ccf32be84",
+    "case": "H-M07",
+    "ctype": "application/json",
+    "expected": {
+      "content": "大事记",
+      "importance": 5,
+      "title": "高重要",
+      "type": "decision"
+    },
+    "input_file": "inputs/H-M07.json",
+    "line": 613,
+    "method": "POST",
+    "path": "/memories",
+    "project": "mneme",
+    "required": {
+      "content": "X"
+    },
+    "same_structure_dev": [
+      "M03"
+    ],
+    "source": "dsh-mneme/test/standalone-api.test.js",
+    "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+    "source_tier": "same_file_new_request",
+    "structure_digest": "e8903d6cd005360bc879d74912477b1ad40f97aecd4bd419a98dfe497cf91a3e"
+  },
+  {
+    "allowed": {
+      "content": "X"
+    },
+    "atom": "永远先讲结论",
+    "body_sha256": "dee729810f8d2eb8c202c765915627391a61429e1494a59427e1bf102233a5bf",
+    "case": "H-M08",
+    "ctype": "application/json",
+    "expected": {
+      "content": "永远先讲结论",
+      "importance": 5,
+      "title": "pin-偏好",
+      "type": "preference"
+    },
+    "input_file": "inputs/H-M08.json",
+    "line": 633,
+    "method": "POST",
+    "path": "/memories",
+    "project": "mneme",
+    "required": {
+      "content": "X"
+    },
+    "same_structure_dev": [
+      "M03"
+    ],
+    "source": "dsh-mneme/test/standalone-api.test.js",
+    "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+    "source_tier": "same_file_new_request",
+    "structure_digest": "e8903d6cd005360bc879d74912477b1ad40f97aecd4bd419a98dfe497cf91a3e"
+  },
+  {
+    "allowed": {
+      "content": "X"
+    },
+    "atom": "先做 A 再做 B",
+    "body_sha256": "22b4640f7671507002956bf48d6033f24afce2ecadb7fa7fe945f6b2ed09f9ce",
+    "case": "H-M09",
+    "ctype": "application/json",
+    "expected": {
+      "content": "先做 A 再做 B",
+      "importance": 5,
+      "title": "普通决策",
+      "type": "decision"
+    },
+    "input_file": "inputs/H-M09.json",
+    "line": 634,
+    "method": "POST",
+    "path": "/memories",
+    "project": "mneme",
+    "required": {
+      "content": "X"
+    },
+    "same_structure_dev": [
+      "M03"
+    ],
+    "source": "dsh-mneme/test/standalone-api.test.js",
+    "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+    "source_tier": "same_file_new_request",
+    "structure_digest": "e8903d6cd005360bc879d74912477b1ad40f97aecd4bd419a98dfe497cf91a3e"
+  },
+  {
+    "allowed": {
+      "content": "X"
+    },
+    "atom": "别的 agent 的事",
+    "body_sha256": "a7f3b28a0cabb0d057906e1fd5af16bc1720345018fbf855e1cd1f269c8943c9",
+    "case": "H-M10",
+    "ctype": "application/json",
+    "expected": {
+      "agent_scope": "other-agent",
+      "content": "别的 agent 的事",
+      "importance": 5,
+      "title": "他域决策",
+      "type": "decision"
+    },
+    "input_file": "inputs/H-M10.json",
+    "line": 650,
+    "method": "POST",
+    "path": "/memories",
+    "project": "mneme",
+    "required": {
+      "content": "X"
+    },
+    "same_structure_dev": [
+      "M05"
+    ],
+    "source": "dsh-mneme/test/standalone-api.test.js",
+    "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+    "source_tier": "same_file_new_request",
+    "structure_digest": "8fda55a1c2b08f8ef82164dda419a9443bf9a7a48e782ce957390beb7952a561"
+  },
+  {
+    "allowed": {
+      "summary": "X",
+      "uid": "X"
+    },
+    "atom": "event11",
+    "body_sha256": "631ab075201ed5b78253f60e470c719a4b888634aa07bf2b2ea8939971a59122",
+    "case": "H-R01",
+    "ctype": "text/calendar",
+    "expected": [
+      [
+        [
+          "DTSTART",
+          [],
+          "20130901T000000Z"
+        ],
+        [
+          "DURATION",
+          [],
+          "P2D"
+        ],
+        [
+          "SUMMARY",
+          [],
+          "event11"
+        ],
+        [
+          "UID",
+          [],
+          "event11"
+        ]
+      ]
+    ],
+    "input_file": "inputs/H-R01.ics",
+    "line": null,
+    "method": "PUT",
+    "path": "/ops/calendar/upstream.ics",
+    "project": "radicale",
+    "required": {
+      "uid": "X"
+    },
+    "same_structure_dev": [],
+    "source": "radicale/tests/static/event11.ics",
+    "source_sha256": "c6a87b0aa1cdb6ac28f1bc403bf563a21e2c93f4599d172f7a35fa3a34e03847",
+    "source_tier": "separate_upstream_fixture_same_release",
+    "structure_digest": "d4527f32ce9318f823da145a4d513f781a6e0a4408338c9b12cdb8dd12023bfa"
+  },
+  {
+    "allowed": {
+      "summary": "X",
+      "uid": "X"
+    },
+    "atom": "event_daily_rrule",
+    "body_sha256": "7647f0b353f0e2d4636f9028086ba1c1c0bd0bed10a86ebadb65e032e24f5299",
+    "case": "H-R02",
+    "ctype": "text/calendar",
+    "expected": [
+      [
+        [
+          "DTSTART",
+          [
+            "TZID=US/Eastern"
+          ],
+          "20060102T120000"
+        ],
+        [
+          "DURATION",
+          [],
+          "PT1H"
+        ],
+        [
+          "RRULE",
+          [],
+          "COUNT=5;FREQ=DAILY"
+        ],
+        [
+          "SUMMARY",
+          [],
+          "Recurring event"
+        ],
+        [
+          "UID",
+          [],
+          "event_daily_rrule"
+        ]
+      ]
+    ],
+    "input_file": "inputs/H-R02.ics",
+    "line": null,
+    "method": "PUT",
+    "path": "/ops/calendar/upstream.ics",
+    "project": "radicale",
+    "required": {
+      "uid": "X"
+    },
+    "same_structure_dev": [],
+    "source": "radicale/tests/static/event_daily_rrule.ics",
+    "source_sha256": "2ac64b13a94b2ec7f31bfe5739e59d093124526dd8a139a716cb100168512341",
+    "source_tier": "separate_upstream_fixture_same_release",
+    "structure_digest": "b08cef11d29dce5f6b623178c0a5df35cf16e29f7139d796ba9d5264a64bb947"
+  },
+  {
+    "allowed": {
+      "summary": "X",
+      "uid": "X"
+    },
+    "atom": "9fb6578a-07a6-4c61-8406-69229713d40e",
+    "body_sha256": "6e96c6a3bf97cff13b7094b6e5868e8a066fb5d82f4645ce777bbc81ccc64aa7",
+    "case": "H-R03",
+    "ctype": "text/calendar",
+    "expected": [
+      [
+        [
+          "DTEND",
+          [
+            "TZID=Europe/Paris"
+          ],
+          "20240606T203000"
+        ],
+        [
+          "DTSTART",
+          [
+            "TZID=Europe/Paris"
+          ],
+          "20240606T193000"
+        ],
+        [
+          "EXDATE",
+          [
+            "TZID=Europe/Paris"
+          ],
+          "20240704T193000"
+        ],
+        [
+          "RRULE",
+          [],
+          "BYDAY=TH;FREQ=WEEKLY;WKST=MO"
+        ],
+        [
+          "SUMMARY",
+          [],
+          "Escalade"
+        ],
+        [
+          "UID",
+          [],
+          "9fb6578a-07a6-4c61-8406-69229713d40e"
+        ]
+      ],
+      [
+        [
+          "DTEND",
+          [
+            "TZID=Europe/Paris"
+          ],
+          "20241128T203000"
+        ],
+        [
+          "DTSTART",
+          [
+            "TZID=Europe/Paris"
+          ],
+          "20241128T193000"
+        ],
+        [
+          "EXDATE",
+          [
+            "TZID=Europe/Paris"
+          ],
+          "20240704T193000"
+        ],
+        [
+          "RECURRENCE-ID",
+          [
+            "TZID=Europe/Paris"
+          ],
+          "20241128T193000"
+        ],
+        [
+          "SUMMARY",
+          [],
+          "Escalade avec Romain"
+        ],
+        [
+          "UID",
+          [],
+          "9fb6578a-07a6-4c61-8406-69229713d40e"
+        ]
+      ]
+    ],
+    "input_file": "inputs/H-R03.ics",
+    "line": null,
+    "method": "PUT",
+    "path": "/ops/calendar/upstream.ics",
+    "project": "radicale",
+    "required": {
+      "uid": "X"
+    },
+    "same_structure_dev": [],
+    "source": "radicale/tests/static/event_exdate_without_rrule.ics",
+    "source_sha256": "adf65affb0cd309f7cdd72decbb541b444c8eec65fbd608d2073d4eebd83cd80",
+    "source_tier": "separate_upstream_fixture_same_release",
+    "structure_digest": "40a6ae83e570a5530aeda6fcf26d52a64f05375738029463ee1b4235754295c2"
+  },
+  {
+    "allowed": {
+      "summary": "X",
+      "uid": "X"
+    },
+    "atom": "event_full_day_rrule",
+    "body_sha256": "fbfc90c7f5a3b62cf1556c4defa88e052f384e60285c85fa2c09eff931ae2462",
+    "case": "H-R04",
+    "ctype": "text/calendar",
+    "expected": [
+      [
+        [
+          "DTEND",
+          [
+            "TZID=US/Eastern"
+          ],
+          "20060103"
+        ],
+        [
+          "DTSTART",
+          [
+            "TZID=US/Eastern"
+          ],
+          "20060102"
+        ],
+        [
+          "RRULE",
+          [],
+          "COUNT=5;FREQ=DAILY"
+        ],
+        [
+          "SUMMARY",
+          [],
+          "Recurring event"
+        ],
+        [
+          "UID",
+          [],
+          "event_full_day_rrule"
+        ]
+      ]
+    ],
+    "input_file": "inputs/H-R04.ics",
+    "line": null,
+    "method": "PUT",
+    "path": "/ops/calendar/upstream.ics",
+    "project": "radicale",
+    "required": {
+      "uid": "X"
+    },
+    "same_structure_dev": [],
+    "source": "radicale/tests/static/event_full_day_rrule.ics",
+    "source_sha256": "7c46987fd37119bf703397aa4845d4f6c3a941319e1da89b313343be48d40beb",
+    "source_tier": "separate_upstream_fixture_same_release",
+    "structure_digest": "56a2f60fdec18ec9ee7efd136026696ea8eb38fe860bd65223e2dc28dd4a0997"
+  },
+  {
+    "allowed": {
+      "summary": "X",
+      "uid": "X"
+    },
+    "atom": "test-rdate-period-start-duration",
+    "body_sha256": "809658a69b8e0d61d9de1bbd7f03cbb97450f1e221d0a1094073d7783ea6ed41",
+    "case": "H-R05",
+    "ctype": "text/calendar",
+    "expected": [
+      [
+        [
+          "DTSTART",
+          [],
+          "20000101T000000Z"
+        ],
+        [
+          "DURATION",
+          [],
+          "PT1H"
+        ],
+        [
+          "RDATE",
+          [
+            "VALUE=PERIOD"
+          ],
+          "20000102T000000Z/PT2H"
+        ],
+        [
+          "RRULE",
+          [],
+          "FREQ=WEEKLY"
+        ],
+        [
+          "UID",
+          [],
+          "test-rdate-period-start-duration"
+        ]
+      ]
+    ],
+    "input_file": "inputs/H-R05.ics",
+    "line": null,
+    "method": "PUT",
+    "path": "/ops/calendar/upstream.ics",
+    "project": "radicale",
+    "required": {
+      "uid": "X"
+    },
+    "same_structure_dev": [],
+    "source": "radicale/tests/static/event_rdate_period_start_duration.ics",
+    "source_sha256": "507cd6d9811f5a676c5fd9f1989fae3ef38db478ff0b12daa0f644932fccbaab",
+    "source_tier": "separate_upstream_fixture_same_release",
+    "structure_digest": "edf3bd25dad8b01864f9f04b2713b1d66637b4b862fc10e720ab3e3f4bbdbde2"
+  },
+  {
+    "allowed": {
+      "summary": "X",
+      "uid": "X"
+    },
+    "atom": "event_rrule_rdate",
+    "body_sha256": "1ff969c5ada914d0199edea66a585cf4e3196206e510c77222df955cb78d2d82",
+    "case": "H-R06",
+    "ctype": "text/calendar",
+    "expected": [
+      [
+        [
+          "DTSTART",
+          [],
+          "20060102T170000Z"
+        ],
+        [
+          "DURATION",
+          [],
+          "PT1H"
+        ],
+        [
+          "RDATE",
+          [],
+          "20060110T170000Z"
+        ],
+        [
+          "RRULE",
+          [],
+          "COUNT=3;FREQ=DAILY"
+        ],
+        [
+          "SUMMARY",
+          [],
+          "Daily recurring meeting"
+        ],
+        [
+          "UID",
+          [],
+          "event_rrule_rdate"
+        ]
+      ]
+    ],
+    "input_file": "inputs/H-R06.ics",
+    "line": null,
+    "method": "PUT",
+    "path": "/ops/calendar/upstream.ics",
+    "project": "radicale",
+    "required": {
+      "uid": "X"
+    },
+    "same_structure_dev": [],
+    "source": "radicale/tests/static/event_rrule_rdate.ics",
+    "source_sha256": "35960396a85a49b53e74b438cee277fd4e5e93af4d40526ec577133fa4fa6cde",
+    "source_tier": "separate_upstream_fixture_same_release",
+    "structure_digest": "078f13d2a788257985b8fe84669eaeb2b9bea22c31e65d3efe9216c59496dddd"
+  },
+  {
+    "allowed": {
+      "summary": "X",
+      "uid": "X"
+    },
+    "atom": "E96B9F38-8F70-4F1D-AAAC-2CD0BAC40551",
+    "body_sha256": "e18d28d992825649c1e7bbf64db983684db176a7bd2bf2aacb3d0a2ec2afa45c",
+    "case": "H-R07",
+    "ctype": "text/calendar",
+    "expected": [
+      [
+        [
+          "DTEND",
+          [
+            "TZID=Europe/Moscow"
+          ],
+          "20180420T130000"
+        ],
+        [
+          "DTSTART",
+          [
+            "TZID=Europe/Moscow"
+          ],
+          "20180420T120000"
+        ],
+        [
+          "SUMMARY",
+          [],
+          "ня — 2"
+        ],
+        [
+          "UID",
+          [],
+          "E96B9F38-8F70-4F1D-AAAC-2CD0BAC40551"
+        ]
+      ]
+    ],
+    "input_file": "inputs/H-R07.ics",
+    "line": null,
+    "method": "PUT",
+    "path": "/ops/calendar/upstream.ics",
+    "project": "radicale",
+    "required": {
+      "uid": "X"
+    },
+    "same_structure_dev": [],
+    "source": "radicale/tests/static/event_timezone_seconds.ics",
+    "source_sha256": "ba05c8ce5bf62e62959f460d6bc174413f11571f07a1b6fbf742a0dc4542e351",
+    "source_tier": "separate_upstream_fixture_same_release",
+    "structure_digest": "0ca77f1196c29ef28526dbac643f2dfd417c5f0c914a2d63b6faea72ca7371b6"
+  },
+  {
+    "allowed": {
+      "summary": "X",
+      "uid": "X"
+    },
+    "atom": "event_weekly_rrule",
+    "body_sha256": "b924603fe3e17d0a2b34ab06d5fda408e513f37cee48fd03d1bb84c1bfa19fe8",
+    "case": "H-R08",
+    "ctype": "text/calendar",
+    "expected": [
+      [
+        [
+          "DTSTART",
+          [
+            "TZID=US/Eastern"
+          ],
+          "20060321T150000"
+        ],
+        [
+          "DURATION",
+          [],
+          "PT1H"
+        ],
+        [
+          "RRULE",
+          [],
+          "COUNT=5;FREQ=WEEKLY"
+        ],
+        [
+          "SUMMARY",
+          [],
+          "Recurring event"
+        ],
+        [
+          "UID",
+          [],
+          "event_weekly_rrule"
+        ]
+      ]
+    ],
+    "input_file": "inputs/H-R08.ics",
+    "line": null,
+    "method": "PUT",
+    "path": "/ops/calendar/upstream.ics",
+    "project": "radicale",
+    "required": {
+      "uid": "X"
+    },
+    "same_structure_dev": [],
+    "source": "radicale/tests/static/event_weekly_rrule.ics",
+    "source_sha256": "ae332426ad1af78bb6e36ea303b8619aa60738bb718fc73a0b10d5781b194875",
+    "source_tier": "separate_upstream_fixture_same_release",
+    "structure_digest": "b08cef11d29dce5f6b623178c0a5df35cf16e29f7139d796ba9d5264a64bb947"
+  },
+  {
+    "allowed": {
+      "summary": "X",
+      "uid": "X"
+    },
+    "atom": "event_daily_rrule_forever",
+    "body_sha256": "821b93542deb9957746d58699d1c8cfa8e71a24527ef0c76566810439da0490c",
+    "case": "H-R09",
+    "ctype": "text/calendar",
+    "expected": [
+      [
+        [
+          "DTSTART",
+          [
+            "TZID=US/Eastern"
+          ],
+          "20060102T120000"
+        ],
+        [
+          "DURATION",
+          [],
+          "PT1H"
+        ],
+        [
+          "RRULE",
+          [],
+          "FREQ=DAILY"
+        ],
+        [
+          "SUMMARY",
+          [],
+          "Recurring event"
+        ],
+        [
+          "UID",
+          [],
+          "event_daily_rrule_forever"
+        ]
+      ]
+    ],
+    "input_file": "inputs/H-R09.ics",
+    "line": null,
+    "method": "PUT",
+    "path": "/ops/calendar/upstream.ics",
+    "project": "radicale",
+    "required": {
+      "uid": "X"
+    },
+    "same_structure_dev": [],
+    "source": "radicale/tests/static/event_daily_rrule_forever.ics",
+    "source_sha256": "de9cd2789e58798001f8151efd2caca00bbc2cf61e5c18108a0c88c0877266fb",
+    "source_tier": "separate_upstream_fixture_same_release",
+    "structure_digest": "b08cef11d29dce5f6b623178c0a5df35cf16e29f7139d796ba9d5264a64bb947"
+  },
+  {
+    "allowed": {
+      "summary": "X",
+      "uid": "X"
+    },
+    "atom": "event_full_day_rrule_overridden",
+    "body_sha256": "2fd653a06bef1a3f25b1c09f69351c9cd53cbaf092380b6fba6cc62dc68ac22b",
+    "case": "H-R10",
+    "ctype": "text/calendar",
+    "expected": [
+      [
+        [
+          "DTEND",
+          [
+            "VALUE=DATE"
+          ],
+          "20060103"
+        ],
+        [
+          "DTSTART",
+          [
+            "VALUE=DATE"
+          ],
+          "20060102"
+        ],
+        [
+          "RRULE",
+          [],
+          "COUNT=3;FREQ=DAILY"
+        ],
+        [
+          "SUMMARY",
+          [],
+          "All day recurring"
+        ],
+        [
+          "UID",
+          [],
+          "event_full_day_rrule_overridden"
+        ]
+      ],
+      [
+        [
+          "DTEND",
+          [
+            "VALUE=DATE"
+          ],
+          "20060111"
+        ],
+        [
+          "DTSTART",
+          [
+            "VALUE=DATE"
+          ],
+          "20060110"
+        ],
+        [
+          "RECURRENCE-ID",
+          [
+            "VALUE=DATE"
+          ],
+          "20060103"
+        ],
+        [
+          "SUMMARY",
+          [],
+          "Overridden instance"
+        ],
+        [
+          "UID",
+          [],
+          "event_full_day_rrule_overridden"
+        ]
+      ]
+    ],
+    "input_file": "inputs/H-R10.ics",
+    "line": null,
+    "method": "PUT",
+    "path": "/ops/calendar/upstream.ics",
+    "project": "radicale",
+    "required": {
+      "uid": "X"
+    },
+    "same_structure_dev": [],
+    "source": "radicale/tests/static/event_full_day_rrule_overridden.ics",
+    "source_sha256": "a5d700d63dcb6e88fdb4079379bd807a5f9f00c1922c0c3bccf29e6295a27162",
+    "source_tier": "separate_upstream_fixture_same_release",
+    "structure_digest": "1f3231cd37c750e09ad82a36db966ebdfda2de7767a471c4b8bc24e7823dcab2"
+  }
+]

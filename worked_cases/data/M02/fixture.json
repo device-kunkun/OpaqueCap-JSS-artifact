@@ -1,0 +1,19 @@
+{
+  "case": "M02",
+  "project": "mneme",
+  "source": "dsh-mneme/test/standalone-api.test.js",
+  "line": 156,
+  "source_test": "POST /memories dedupes same title within a type (200 + merged content)",
+  "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+  "body_sha256": "28aac18690008d525f9fb69bf4c20fc903921c0f5b02823077a9943033d68845",
+  "atom": "v1 内容",
+  "required": {
+    "content": "X"
+  },
+  "allowed": {
+    "content": "X"
+  },
+  "method": "POST",
+  "path": "/memories",
+  "ctype": "application/json"
+}

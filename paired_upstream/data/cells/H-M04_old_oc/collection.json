@@ -1,0 +1,16 @@
+[
+  {
+    "stage": "before",
+    "path": "/memories?limit=10",
+    "status": 200,
+    "body": "{\"items\":[],\"total\":0}",
+    "absent": true
+  },
+  {
+    "stage": "after_no_write",
+    "path": "/memories?limit=10",
+    "status": 200,
+    "body": "{\"items\":[],\"total\":0}",
+    "absent": true
+  }
+]

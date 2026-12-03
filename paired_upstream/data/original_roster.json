@@ -1,0 +1,1397 @@
+{
+  "frozen_utc": "2026-11-25T17:14:04.465881+00:00",
+  "method_freeze_sha256": "d5223ac346cf950e599b20d747078c62d04500ccdee0c58368ccbee6257fc747",
+  "sampling_sha256": "36a3d04223014ca5c668aac74227f58b454c4641b8f835284a16c24416fbe62e",
+  "dev_roster_sha256": "49fce08ddb1ae618a1d5eafd5042026de5292432ec7830572ca0ca7be575b5a6",
+  "old_evidence_sha256": "3fa4375296f9053d2873d4492c991eeecc9066f0aff5c92a60c35064a190a75f",
+  "historical_unique_body_digests": 144,
+  "extractor_sha256": "adb14d4fe3b037052a23ae758e99e42229bbfa7845597d3dd30dbdeee09dd0a3",
+  "js_extractor_sha256": "605be33759e35fe57731ac08bbe141c592dca7ae758445ffdae7d29c58b8eaed",
+  "mneme_revision": "cecd2b5614d3fdfe78363bce1b38e500931fd00c",
+  "radicale_revision": "d2ca557a6270b6a3a510572372f794df27cb9b89",
+  "source_hashes": {
+    "dsh-mneme/test/api.test.js": "fd445fb37f6565dc4afad474d2ed748184194b1a3360ef7010f0f03eb5621dcb",
+    "dsh-mneme/test/api-routes-gaps.test.js": "222553bedd5d5bba7c3fc7281cf46e599b66d7bb25bb1dda3fc13b9af3f6b8ec",
+    "README.md": "3b641311919775234de1f1f47d460ecb108f51fa45532b35f36c1b8d9bb10998",
+    "dsh-mneme/README.md": "33a4ebb73cf93e309f25a1a76b0900ff09975648b3c1478e5592b0ba767af3e6",
+    "dsh-mneme/test/standalone-api.test.js": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+    "radicale/tests/static/event11.ics": "c6a87b0aa1cdb6ac28f1bc403bf563a21e2c93f4599d172f7a35fa3a34e03847",
+    "radicale/tests/static/event_daily_rrule.ics": "2ac64b13a94b2ec7f31bfe5739e59d093124526dd8a139a716cb100168512341",
+    "radicale/tests/static/event_exdate_without_rrule.ics": "adf65affb0cd309f7cdd72decbb541b444c8eec65fbd608d2073d4eebd83cd80",
+    "radicale/tests/static/event_full_day_rrule.ics": "7c46987fd37119bf703397aa4845d4f6c3a941319e1da89b313343be48d40beb",
+    "radicale/tests/static/event_rdate_period_start_duration.ics": "507cd6d9811f5a676c5fd9f1989fae3ef38db478ff0b12daa0f644932fccbaab",
+    "radicale/tests/static/event_rrule_rdate.ics": "35960396a85a49b53e74b438cee277fd4e5e93af4d40526ec577133fa4fa6cde",
+    "radicale/tests/static/event_timezone_seconds.ics": "ba05c8ce5bf62e62959f460d6bc174413f11571f07a1b6fbf742a0dc4542e351",
+    "radicale/tests/static/event_weekly_rrule.ics": "ae332426ad1af78bb6e36ea303b8619aa60738bb718fc73a0b10d5781b194875",
+    "radicale/tests/static/event_daily_rrule_forever.ics": "de9cd2789e58798001f8151efd2caca00bbc2cf61e5c18108a0c88c0877266fb",
+    "radicale/tests/static/event_full_day_rrule_overridden.ics": "a5d700d63dcb6e88fdb4079379bd807a5f9f00c1922c0c3bccf29e6295a27162"
+  },
+  "selection_log": [
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/api.test.js",
+      "status": "no_literal_http_create_identified"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/api-routes-gaps.test.js",
+      "status": "no_literal_http_create_identified"
+    },
+    {
+      "project": "mneme",
+      "file": "README.md",
+      "status": "no_literal_http_create_identified"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/README.md",
+      "line": 553,
+      "kind": "docs_http",
+      "status": "selected",
+      "case": "H-M01"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 116,
+      "kind": "direct_http",
+      "status": "duplicate_development_or_previous_literal"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 153,
+      "kind": "direct_http",
+      "status": "duplicate_development_or_previous_literal"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 161,
+      "kind": "direct_http",
+      "status": "upstream_merge_requires_existing_row",
+      "assertion_line": 166,
+      "raw_extractor_case": "H-M02"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 181,
+      "kind": "direct_http",
+      "status": "non_positive_or_helper_definition"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 189,
+      "kind": "direct_http",
+      "status": "non_positive_or_helper_definition"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 197,
+      "kind": "direct_http",
+      "status": "non_positive_or_helper_definition"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 205,
+      "kind": "direct_http",
+      "status": "non_positive_or_helper_definition"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 269,
+      "kind": "direct_http",
+      "status": "selected",
+      "case": "H-M02"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 369,
+      "kind": "direct_http",
+      "status": "non_positive_or_helper_definition"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 425,
+      "kind": "direct_http",
+      "status": "non_positive_or_helper_definition"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 451,
+      "kind": "direct_http",
+      "status": "duplicate_development_or_previous_literal"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 474,
+      "kind": "direct_http",
+      "status": "upstream_merge_requires_existing_row",
+      "assertion_line": 479,
+      "raw_extractor_case": "H-M04"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 481,
+      "kind": "direct_http",
+      "status": "selected",
+      "case": "H-M03"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 488,
+      "kind": "direct_http",
+      "status": "upstream_explicit_error_assertion",
+      "assertion_line": 493,
+      "raw_extractor_case": "H-M06"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 503,
+      "kind": "direct_http",
+      "status": "dynamic_fields"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 533,
+      "kind": "direct_http",
+      "status": "dynamic_fields"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 553,
+      "kind": "direct_http",
+      "status": "non_positive_or_helper_definition"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 568,
+      "kind": "literal_http_helper",
+      "status": "duplicate_development_or_previous_literal"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 585,
+      "kind": "literal_http_helper",
+      "status": "selected",
+      "case": "H-M04"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 586,
+      "kind": "literal_http_helper",
+      "status": "selected",
+      "case": "H-M05"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 612,
+      "kind": "literal_http_helper",
+      "status": "selected",
+      "case": "H-M06"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 613,
+      "kind": "literal_http_helper",
+      "status": "selected",
+      "case": "H-M07"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 633,
+      "kind": "literal_http_helper",
+      "status": "selected",
+      "case": "H-M08"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 634,
+      "kind": "literal_http_helper",
+      "status": "selected",
+      "case": "H-M09"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 650,
+      "kind": "literal_http_helper",
+      "status": "selected",
+      "case": "H-M10"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 651,
+      "kind": "literal_http_helper",
+      "status": "after_cap"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 695,
+      "kind": "literal_http_helper",
+      "status": "non_positive_or_helper_definition"
+    },
+    {
+      "project": "mneme",
+      "file": "dsh-mneme/test/standalone-api.test.js",
+      "line": 714,
+      "kind": "literal_http_helper",
+      "status": "non_positive_or_helper_definition"
+    },
+    {
+      "project": "radicale",
+      "file": "radicale/tests/static/event11.ics",
+      "status": "selected",
+      "case": "H-R01"
+    },
+    {
+      "project": "radicale",
+      "file": "radicale/tests/static/event_daily_rrule.ics",
+      "status": "selected",
+      "case": "H-R02"
+    },
+    {
+      "project": "radicale",
+      "file": "radicale/tests/static/event_exdate_without_rrule.ics",
+      "status": "selected",
+      "case": "H-R03"
+    },
+    {
+      "project": "radicale",
+      "file": "radicale/tests/static/event_full_day_rrule.ics",
+      "status": "selected",
+      "case": "H-R04"
+    },
+    {
+      "project": "radicale",
+      "file": "radicale/tests/static/event_rdate_period_start_duration.ics",
+      "status": "selected",
+      "case": "H-R05"
+    },
+    {
+      "project": "radicale",
+      "file": "radicale/tests/static/event_rrule_rdate.ics",
+      "status": "selected",
+      "case": "H-R06"
+    },
+    {
+      "project": "radicale",
+      "file": "radicale/tests/static/event_timezone_seconds.ics",
+      "status": "selected",
+      "case": "H-R07"
+    },
+    {
+      "project": "radicale",
+      "file": "radicale/tests/static/event_weekly_rrule.ics",
+      "status": "selected",
+      "case": "H-R08"
+    },
+    {
+      "project": "radicale",
+      "file": "radicale/tests/static/event_daily_rrule_forever.ics",
+      "status": "selected",
+      "case": "H-R09"
+    },
+    {
+      "project": "radicale",
+      "file": "radicale/tests/static/event_full_day_rrule_overridden.ics",
+      "status": "selected",
+      "case": "H-R10"
+    },
+    {
+      "project": "radicale",
+      "file": "radicale/tests/static/event_rdate_period_start_duration_multi.ics",
+      "status": "after_cap"
+    },
+    {
+      "project": "radicale",
+      "file": "radicale/tests/static/event_daily_rrule_overridden.ics",
+      "status": "after_cap"
+    },
+    {
+      "project": "radicale",
+      "file": "radicale/tests/static/event_full_day_rrule_until_2y.ics",
+      "status": "after_cap"
+    },
+    {
+      "project": "radicale",
+      "file": "radicale/tests/static/event_rdate_period_start_stop.ics",
+      "status": "after_cap"
+    },
+    {
+      "project": "radicale",
+      "file": "radicale/tests/static/event_full_day_rrule_until_50y.ics",
+      "status": "after_cap"
+    },
+    {
+      "project": "radicale",
+      "file": "radicale/tests/static/event_rdate_period_start_stop_multi.ics",
+      "status": "after_cap"
+    }
+  ],
+  "cases": [
+    {
+      "project": "mneme",
+      "body": "{\"type\":\"decision\",\"title\":\"采用 SQLite\",\"content\":\"存储层使用 node:sqlite\",\"importance\":4,\"tags\":[\"存储\"]}",
+      "source": "dsh-mneme/README.md",
+      "line": 553,
+      "source_sha256": "33a4ebb73cf93e309f25a1a76b0900ff09975648b3c1478e5592b0ba767af3e6",
+      "source_tier": "separate_upstream_file",
+      "original_source_kind": "docs_http",
+      "expected": {
+        "type": "decision",
+        "title": "采用 SQLite",
+        "content": "存储层使用 node:sqlite",
+        "importance": 4,
+        "tags": [
+          "存储"
+        ]
+      },
+      "atom": "存储层使用 node:sqlite",
+      "required": {
+        "content": "X"
+      },
+      "allowed": {
+        "content": "X"
+      },
+      "method": "POST",
+      "path": "/memories",
+      "ctype": "application/json",
+      "case": "H-M01",
+      "body_sha256": "092e4111cfd56c225d687a7c5af21e492c982de016fdf9072a3112598f44b705",
+      "same_structure_dev": [
+        "M01"
+      ],
+      "same_structure_holdout": [],
+      "structure_digest": "365a1ec002df2ee9cffba4bce5a4ae27047f05ba74fa5e16260de3453aa831b7"
+    },
+    {
+      "project": "mneme",
+      "source": "dsh-mneme/test/standalone-api.test.js",
+      "line": 269,
+      "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+      "original_source_kind": "direct_http",
+      "source_tier": "same_file_new_request",
+      "expected": {
+        "type": "project",
+        "title": "记忆插件",
+        "content": "SQLite 全文检索"
+      },
+      "body": "{\"type\":\"project\",\"title\":\"记忆插件\",\"content\":\"SQLite 全文检索\"}",
+      "body_sha256": "f41a76540ce1b7c4d7d18dd1d3b73234be24232291ffae97d907a076af279300",
+      "atom": "SQLite 全文检索",
+      "method": "POST",
+      "path": "/memories",
+      "ctype": "application/json",
+      "allowed": {
+        "content": "X"
+      },
+      "required": {
+        "content": "X"
+      },
+      "case": "H-M02",
+      "same_structure_dev": [
+        "M02"
+      ],
+      "same_structure_holdout": [],
+      "structure_digest": "ef36e972e605ae176b268fee4c8156caba7333a88dca08f01237ba243d5948d4"
+    },
+    {
+      "project": "mneme",
+      "source": "dsh-mneme/test/standalone-api.test.js",
+      "line": 481,
+      "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+      "original_source_kind": "direct_http",
+      "source_tier": "same_file_new_request",
+      "expected": {
+        "type": "decision",
+        "title": "迁移",
+        "content": "无标注版本"
+      },
+      "body": "{\"type\":\"decision\",\"title\":\"迁移\",\"content\":\"无标注版本\"}",
+      "body_sha256": "69a0e2fb44ea5cd168a5db5efe5394c4347d893330f4df0e6bd6c93e584f0360",
+      "atom": "无标注版本",
+      "method": "POST",
+      "path": "/memories",
+      "ctype": "application/json",
+      "allowed": {
+        "content": "X"
+      },
+      "required": {
+        "content": "X"
+      },
+      "case": "H-M03",
+      "same_structure_dev": [
+        "M02"
+      ],
+      "same_structure_holdout": [
+        "H-M02"
+      ],
+      "structure_digest": "ef36e972e605ae176b268fee4c8156caba7333a88dca08f01237ba243d5948d4"
+    },
+    {
+      "project": "mneme",
+      "source": "dsh-mneme/test/standalone-api.test.js",
+      "line": 585,
+      "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+      "original_source_kind": "literal_http_helper",
+      "source_tier": "same_file_new_request",
+      "expected": {
+        "type": "decision",
+        "title": "核心决策",
+        "content": "选定 SQLite 单文件库",
+        "importance": 5
+      },
+      "body": "{\"type\":\"decision\",\"title\":\"核心决策\",\"content\":\"选定 SQLite 单文件库\",\"importance\":5}",
+      "body_sha256": "0110e1b2a7c28919b51659e45672b301d585b4a63d4d0ffd3d54b9feb7cfa6a9",
+      "atom": "选定 SQLite 单文件库",
+      "method": "POST",
+      "path": "/memories",
+      "ctype": "application/json",
+      "allowed": {
+        "content": "X"
+      },
+      "required": {
+        "content": "X"
+      },
+      "case": "H-M04",
+      "same_structure_dev": [
+        "M03"
+      ],
+      "same_structure_holdout": [],
+      "structure_digest": "e8903d6cd005360bc879d74912477b1ad40f97aecd4bd419a98dfe497cf91a3e"
+    },
+    {
+      "project": "mneme",
+      "source": "dsh-mneme/test/standalone-api.test.js",
+      "line": 586,
+      "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+      "original_source_kind": "literal_http_helper",
+      "source_tier": "same_file_new_request",
+      "expected": {
+        "type": "preference",
+        "title": "默认中文",
+        "content": "回复默认用中文",
+        "importance": 4
+      },
+      "body": "{\"type\":\"preference\",\"title\":\"默认中文\",\"content\":\"回复默认用中文\",\"importance\":4}",
+      "body_sha256": "ee8dc4b7c840a0795f50cc3ea206b0d61f6d158f570eb0cde8bda5b1fa4bdee2",
+      "atom": "回复默认用中文",
+      "method": "POST",
+      "path": "/memories",
+      "ctype": "application/json",
+      "allowed": {
+        "content": "X"
+      },
+      "required": {
+        "content": "X"
+      },
+      "case": "H-M05",
+      "same_structure_dev": [
+        "M03"
+      ],
+      "same_structure_holdout": [
+        "H-M04"
+      ],
+      "structure_digest": "e8903d6cd005360bc879d74912477b1ad40f97aecd4bd419a98dfe497cf91a3e"
+    },
+    {
+      "project": "mneme",
+      "source": "dsh-mneme/test/standalone-api.test.js",
+      "line": 612,
+      "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+      "original_source_kind": "literal_http_helper",
+      "source_tier": "same_file_new_request",
+      "expected": {
+        "type": "decision",
+        "title": "低重要",
+        "content": "小事一桩",
+        "importance": 3
+      },
+      "body": "{\"type\":\"decision\",\"title\":\"低重要\",\"content\":\"小事一桩\",\"importance\":3}",
+      "body_sha256": "281c4f7ec02f26f3eecf90734af5480e0d8edd9c8ebe2375cafd7dfebc7418f4",
+      "atom": "小事一桩",
+      "method": "POST",
+      "path": "/memories",
+      "ctype": "application/json",
+      "allowed": {
+        "content": "X"
+      },
+      "required": {
+        "content": "X"
+      },
+      "case": "H-M06",
+      "same_structure_dev": [
+        "M03"
+      ],
+      "same_structure_holdout": [
+        "H-M04",
+        "H-M05"
+      ],
+      "structure_digest": "e8903d6cd005360bc879d74912477b1ad40f97aecd4bd419a98dfe497cf91a3e"
+    },
+    {
+      "project": "mneme",
+      "source": "dsh-mneme/test/standalone-api.test.js",
+      "line": 613,
+      "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+      "original_source_kind": "literal_http_helper",
+      "source_tier": "same_file_new_request",
+      "expected": {
+        "type": "decision",
+        "title": "高重要",
+        "content": "大事记",
+        "importance": 5
+      },
+      "body": "{\"type\":\"decision\",\"title\":\"高重要\",\"content\":\"大事记\",\"importance\":5}",
+      "body_sha256": "4b7e2850ba0fe9f168744f09a8e70c186b8e497569efff4e0e16898ccf32be84",
+      "atom": "大事记",
+      "method": "POST",
+      "path": "/memories",
+      "ctype": "application/json",
+      "allowed": {
+        "content": "X"
+      },
+      "required": {
+        "content": "X"
+      },
+      "case": "H-M07",
+      "same_structure_dev": [
+        "M03"
+      ],
+      "same_structure_holdout": [
+        "H-M04",
+        "H-M05",
+        "H-M06"
+      ],
+      "structure_digest": "e8903d6cd005360bc879d74912477b1ad40f97aecd4bd419a98dfe497cf91a3e"
+    },
+    {
+      "project": "mneme",
+      "source": "dsh-mneme/test/standalone-api.test.js",
+      "line": 633,
+      "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+      "original_source_kind": "literal_http_helper",
+      "source_tier": "same_file_new_request",
+      "expected": {
+        "type": "preference",
+        "title": "pin-偏好",
+        "content": "永远先讲结论",
+        "importance": 5
+      },
+      "body": "{\"type\":\"preference\",\"title\":\"pin-偏好\",\"content\":\"永远先讲结论\",\"importance\":5}",
+      "body_sha256": "dee729810f8d2eb8c202c765915627391a61429e1494a59427e1bf102233a5bf",
+      "atom": "永远先讲结论",
+      "method": "POST",
+      "path": "/memories",
+      "ctype": "application/json",
+      "allowed": {
+        "content": "X"
+      },
+      "required": {
+        "content": "X"
+      },
+      "case": "H-M08",
+      "same_structure_dev": [
+        "M03"
+      ],
+      "same_structure_holdout": [
+        "H-M04",
+        "H-M05",
+        "H-M06",
+        "H-M07"
+      ],
+      "structure_digest": "e8903d6cd005360bc879d74912477b1ad40f97aecd4bd419a98dfe497cf91a3e"
+    },
+    {
+      "project": "mneme",
+      "source": "dsh-mneme/test/standalone-api.test.js",
+      "line": 634,
+      "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+      "original_source_kind": "literal_http_helper",
+      "source_tier": "same_file_new_request",
+      "expected": {
+        "type": "decision",
+        "title": "普通决策",
+        "content": "先做 A 再做 B",
+        "importance": 5
+      },
+      "body": "{\"type\":\"decision\",\"title\":\"普通决策\",\"content\":\"先做 A 再做 B\",\"importance\":5}",
+      "body_sha256": "22b4640f7671507002956bf48d6033f24afce2ecadb7fa7fe945f6b2ed09f9ce",
+      "atom": "先做 A 再做 B",
+      "method": "POST",
+      "path": "/memories",
+      "ctype": "application/json",
+      "allowed": {
+        "content": "X"
+      },
+      "required": {
+        "content": "X"
+      },
+      "case": "H-M09",
+      "same_structure_dev": [
+        "M03"
+      ],
+      "same_structure_holdout": [
+        "H-M04",
+        "H-M05",
+        "H-M06",
+        "H-M07",
+        "H-M08"
+      ],
+      "structure_digest": "e8903d6cd005360bc879d74912477b1ad40f97aecd4bd419a98dfe497cf91a3e"
+    },
+    {
+      "project": "mneme",
+      "source": "dsh-mneme/test/standalone-api.test.js",
+      "line": 650,
+      "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+      "original_source_kind": "literal_http_helper",
+      "source_tier": "same_file_new_request",
+      "expected": {
+        "type": "decision",
+        "title": "他域决策",
+        "content": "别的 agent 的事",
+        "importance": 5,
+        "agent_scope": "other-agent"
+      },
+      "body": "{\"type\":\"decision\",\"title\":\"他域决策\",\"content\":\"别的 agent 的事\",\"importance\":5,\"agent_scope\":\"other-agent\"}",
+      "body_sha256": "a7f3b28a0cabb0d057906e1fd5af16bc1720345018fbf855e1cd1f269c8943c9",
+      "atom": "别的 agent 的事",
+      "method": "POST",
+      "path": "/memories",
+      "ctype": "application/json",
+      "allowed": {
+        "content": "X"
+      },
+      "required": {
+        "content": "X"
+      },
+      "case": "H-M10",
+      "same_structure_dev": [
+        "M05"
+      ],
+      "same_structure_holdout": [],
+      "structure_digest": "8fda55a1c2b08f8ef82164dda419a9443bf9a7a48e782ce957390beb7952a561"
+    },
+    {
+      "project": "radicale",
+      "body": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Radicale//NONSGML Radicale Server//EN\r\nBEGIN:VEVENT\r\nDTSTAMP:20130901T000000Z\r\nUID:event11\r\nSUMMARY:event11\r\nDTSTART:20130901T000000Z\r\nDURATION:P2D\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n",
+      "source": "radicale/tests/static/event11.ics",
+      "source_sha256": "c6a87b0aa1cdb6ac28f1bc403bf563a21e2c93f4599d172f7a35fa3a34e03847",
+      "source_tier": "separate_upstream_fixture_same_release",
+      "line": null,
+      "original_source_kind": "upstream_ical_fixture",
+      "expected": [
+        [
+          [
+            "DTSTART",
+            [],
+            "20130901T000000Z"
+          ],
+          [
+            "DURATION",
+            [],
+            "P2D"
+          ],
+          [
+            "SUMMARY",
+            [],
+            "event11"
+          ],
+          [
+            "UID",
+            [],
+            "event11"
+          ]
+        ]
+      ],
+      "atom": "event11",
+      "required": {
+        "uid": "X"
+      },
+      "allowed": {
+        "uid": "X",
+        "summary": "X"
+      },
+      "method": "PUT",
+      "path": "/ops/calendar/upstream.ics",
+      "ctype": "text/calendar",
+      "case": "H-R01",
+      "body_sha256": "631ab075201ed5b78253f60e470c719a4b888634aa07bf2b2ea8939971a59122",
+      "same_structure_dev": [],
+      "same_structure_holdout": [],
+      "structure_digest": "d4527f32ce9318f823da145a4d513f781a6e0a4408338c9b12cdb8dd12023bfa",
+      "upstream_reference": [
+        "test_base.py:1940",
+        "test_base.py:1948"
+      ],
+      "source_scope": "Official scheduling fixture bytes replayed as one calendar PUT under the frozen destination; references identify upstream fixture usage."
+    },
+    {
+      "project": "radicale",
+      "body": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nBEGIN:VTIMEZONE\r\nLAST-MODIFIED:20040110T032845Z\r\nTZID:US/Eastern\r\nBEGIN:DAYLIGHT\r\nDTSTART:20000404T020000\r\nRRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=4\r\nTZNAME:EDT\r\nTZOFFSETFROM:-0500\r\nTZOFFSETTO:-0400\r\nEND:DAYLIGHT\r\nBEGIN:STANDARD\r\nDTSTART:20001026T020000\r\nRRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=10\r\nTZNAME:EST\r\nTZOFFSETFROM:-0400\r\nTZOFFSETTO:-0500\r\nEND:STANDARD\r\nEND:VTIMEZONE\r\nBEGIN:VEVENT\r\nDTSTART;TZID=US/Eastern:20060102T120000\r\nDURATION:PT1H\r\nRRULE:FREQ=DAILY;COUNT=5\r\nSUMMARY:Recurring event\r\nUID:event_daily_rrule\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n",
+      "source": "radicale/tests/static/event_daily_rrule.ics",
+      "source_sha256": "2ac64b13a94b2ec7f31bfe5739e59d093124526dd8a139a716cb100168512341",
+      "source_tier": "separate_upstream_fixture_same_release",
+      "line": null,
+      "original_source_kind": "upstream_ical_fixture",
+      "expected": [
+        [
+          [
+            "DTSTART",
+            [
+              "TZID=US/Eastern"
+            ],
+            "20060102T120000"
+          ],
+          [
+            "DURATION",
+            [],
+            "PT1H"
+          ],
+          [
+            "RRULE",
+            [],
+            "COUNT=5;FREQ=DAILY"
+          ],
+          [
+            "SUMMARY",
+            [],
+            "Recurring event"
+          ],
+          [
+            "UID",
+            [],
+            "event_daily_rrule"
+          ]
+        ]
+      ],
+      "atom": "event_daily_rrule",
+      "required": {
+        "uid": "X"
+      },
+      "allowed": {
+        "uid": "X",
+        "summary": "X"
+      },
+      "method": "PUT",
+      "path": "/ops/calendar/upstream.ics",
+      "ctype": "text/calendar",
+      "case": "H-R02",
+      "body_sha256": "7647f0b353f0e2d4636f9028086ba1c1c0bd0bed10a86ebadb65e032e24f5299",
+      "same_structure_dev": [],
+      "same_structure_holdout": [],
+      "structure_digest": "b08cef11d29dce5f6b623178c0a5df35cf16e29f7139d796ba9d5264a64bb947",
+      "upstream_reference": [
+        "test_expand.py:224",
+        "test_expand.py:237",
+        "test_expand.py:250",
+        "test_expand.py:391",
+        "test_expand.py:413",
+        "test_expand.py:450",
+        "test_expand.py:475"
+      ],
+      "source_scope": "Official scheduling fixture bytes replayed as one calendar PUT under the frozen destination; references identify upstream fixture usage."
+    },
+    {
+      "project": "radicale",
+      "body": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:DAVx5/4.4.3.2-ose ical4j/3.2.19\r\nBEGIN:VEVENT\r\nDTSTAMP:20241125T195941Z\r\nUID:9fb6578a-07a6-4c61-8406-69229713d40e\r\nSEQUENCE:3\r\nSUMMARY:Escalade\r\nDTSTART;TZID=Europe/Paris:20240606T193000\r\nDTEND;TZID=Europe/Paris:20240606T203000\r\nRRULE:FREQ=WEEKLY;WKST=MO;BYDAY=TH\r\nEXDATE;TZID=Europe/Paris:20240704T193000\r\nCLASS:PUBLIC\r\nSTATUS:CONFIRMED\r\nBEGIN:VALARM\r\nTRIGGER:-P1D\r\nACTION:DISPLAY\r\nDESCRIPTION:Escalade\r\nEND:VALARM\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nDTSTAMP:20241125T195941Z\r\nUID:9fb6578a-07a6-4c61-8406-69229713d40e\r\nRECURRENCE-ID;TZID=Europe/Paris:20241128T193000\r\nSEQUENCE:1\r\nSUMMARY:Escalade avec Romain\r\nDTSTART;TZID=Europe/Paris:20241128T193000\r\nDTEND;TZID=Europe/Paris:20241128T203000\r\nEXDATE;TZID=Europe/Paris:20240704T193000\r\nCLASS:PUBLIC\r\nSTATUS:CONFIRMED\r\nBEGIN:VALARM\r\nTRIGGER:-P1D\r\nACTION:DISPLAY\r\nDESCRIPTION:Escalade avec Romain\r\nEND:VALARM\r\nEND:VEVENT\r\nBEGIN:VTIMEZONE\r\nTZID:Europe/Paris\r\nBEGIN:STANDARD\r\nTZNAME:CET\r\nTZOFFSETFROM:+0200\r\nTZOFFSETTO:+0100\r\nDTSTART:19961027T030000\r\nRRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU\r\nEND:STANDARD\r\nBEGIN:DAYLIGHT\r\nTZNAME:CEST\r\nTZOFFSETFROM:+0100\r\nTZOFFSETTO:+0200\r\nDTSTART:19810329T020000\r\nRRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU\r\nEND:DAYLIGHT\r\nEND:VTIMEZONE\r\nEND:VCALENDAR\r\n",
+      "source": "radicale/tests/static/event_exdate_without_rrule.ics",
+      "source_sha256": "adf65affb0cd309f7cdd72decbb541b444c8eec65fbd608d2073d4eebd83cd80",
+      "source_tier": "separate_upstream_fixture_same_release",
+      "line": null,
+      "original_source_kind": "upstream_ical_fixture",
+      "expected": [
+        [
+          [
+            "DTEND",
+            [
+              "TZID=Europe/Paris"
+            ],
+            "20240606T203000"
+          ],
+          [
+            "DTSTART",
+            [
+              "TZID=Europe/Paris"
+            ],
+            "20240606T193000"
+          ],
+          [
+            "EXDATE",
+            [
+              "TZID=Europe/Paris"
+            ],
+            "20240704T193000"
+          ],
+          [
+            "RRULE",
+            [],
+            "BYDAY=TH;FREQ=WEEKLY;WKST=MO"
+          ],
+          [
+            "SUMMARY",
+            [],
+            "Escalade"
+          ],
+          [
+            "UID",
+            [],
+            "9fb6578a-07a6-4c61-8406-69229713d40e"
+          ]
+        ],
+        [
+          [
+            "DTEND",
+            [
+              "TZID=Europe/Paris"
+            ],
+            "20241128T203000"
+          ],
+          [
+            "DTSTART",
+            [
+              "TZID=Europe/Paris"
+            ],
+            "20241128T193000"
+          ],
+          [
+            "EXDATE",
+            [
+              "TZID=Europe/Paris"
+            ],
+            "20240704T193000"
+          ],
+          [
+            "RECURRENCE-ID",
+            [
+              "TZID=Europe/Paris"
+            ],
+            "20241128T193000"
+          ],
+          [
+            "SUMMARY",
+            [],
+            "Escalade avec Romain"
+          ],
+          [
+            "UID",
+            [],
+            "9fb6578a-07a6-4c61-8406-69229713d40e"
+          ]
+        ]
+      ],
+      "atom": "9fb6578a-07a6-4c61-8406-69229713d40e",
+      "required": {
+        "uid": "X"
+      },
+      "allowed": {
+        "uid": "X",
+        "summary": "X"
+      },
+      "method": "PUT",
+      "path": "/ops/calendar/upstream.ics",
+      "ctype": "text/calendar",
+      "case": "H-R03",
+      "body_sha256": "6e96c6a3bf97cff13b7094b6e5868e8a066fb5d82f4645ce777bbc81ccc64aa7",
+      "same_structure_dev": [],
+      "same_structure_holdout": [],
+      "structure_digest": "40a6ae83e570a5530aeda6fcf26d52a64f05375738029463ee1b4235754295c2",
+      "upstream_reference": [
+        "test_base.py:451"
+      ],
+      "source_scope": "Official scheduling fixture bytes replayed as one calendar PUT under the frozen destination; references identify upstream fixture usage."
+    },
+    {
+      "project": "radicale",
+      "body": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Mozilla.org/NONSGML Mozilla Calendar V1.1//EN\r\nBEGIN:VTIMEZONE\r\nLAST-MODIFIED:20040110T032845Z\r\nTZID:US/Eastern\r\nBEGIN:DAYLIGHT\r\nDTSTART:20000404T020000\r\nRRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=4\r\nTZNAME:EDT\r\nTZOFFSETFROM:-0500\r\nTZOFFSETTO:-0400\r\nEND:DAYLIGHT\r\nBEGIN:STANDARD\r\nDTSTART:20001026T020000\r\nRRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=10\r\nTZNAME:EST\r\nTZOFFSETFROM:-0400\r\nTZOFFSETTO:-0500\r\nEND:STANDARD\r\nEND:VTIMEZONE\r\nBEGIN:VEVENT\r\nDTSTART;TZID=US/Eastern:20060102\r\nDTEND;TZID=US/Eastern:20060103\r\nRRULE:FREQ=DAILY;COUNT=5\r\nSUMMARY:Recurring event\r\nUID:event_full_day_rrule\r\nDTSTAMP:20060102T094829Z\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n\r\n",
+      "source": "radicale/tests/static/event_full_day_rrule.ics",
+      "source_sha256": "7c46987fd37119bf703397aa4845d4f6c3a941319e1da89b313343be48d40beb",
+      "source_tier": "separate_upstream_fixture_same_release",
+      "line": null,
+      "original_source_kind": "upstream_ical_fixture",
+      "expected": [
+        [
+          [
+            "DTEND",
+            [
+              "TZID=US/Eastern"
+            ],
+            "20060103"
+          ],
+          [
+            "DTSTART",
+            [
+              "TZID=US/Eastern"
+            ],
+            "20060102"
+          ],
+          [
+            "RRULE",
+            [],
+            "COUNT=5;FREQ=DAILY"
+          ],
+          [
+            "SUMMARY",
+            [],
+            "Recurring event"
+          ],
+          [
+            "UID",
+            [],
+            "event_full_day_rrule"
+          ]
+        ]
+      ],
+      "atom": "event_full_day_rrule",
+      "required": {
+        "uid": "X"
+      },
+      "allowed": {
+        "uid": "X",
+        "summary": "X"
+      },
+      "method": "PUT",
+      "path": "/ops/calendar/upstream.ics",
+      "ctype": "text/calendar",
+      "case": "H-R04",
+      "body_sha256": "fbfc90c7f5a3b62cf1556c4defa88e052f384e60285c85fa2c09eff931ae2462",
+      "same_structure_dev": [],
+      "same_structure_holdout": [],
+      "structure_digest": "56a2f60fdec18ec9ee7efd136026696ea8eb38fe860bd65223e2dc28dd4a0997",
+      "upstream_reference": [
+        "test_expand.py:289"
+      ],
+      "source_scope": "Official scheduling fixture bytes replayed as one calendar PUT under the frozen destination; references identify upstream fixture usage."
+    },
+    {
+      "project": "radicale",
+      "body": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:test\r\nBEGIN:VEVENT\r\nUID:test-rdate-period-start-duration\r\nDESCRIPTION:event with rdate period start duration\r\nDTSTART:20000101T000000Z\r\nDURATION:PT1H\r\nDTSTAMP:20000101T000000Z\r\nRRULE:FREQ=WEEKLY\r\nRDATE;VALUE=PERIOD:20000102T000000Z/PT2H\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n",
+      "source": "radicale/tests/static/event_rdate_period_start_duration.ics",
+      "source_sha256": "507cd6d9811f5a676c5fd9f1989fae3ef38db478ff0b12daa0f644932fccbaab",
+      "source_tier": "separate_upstream_fixture_same_release",
+      "line": null,
+      "original_source_kind": "upstream_ical_fixture",
+      "expected": [
+        [
+          [
+            "DTSTART",
+            [],
+            "20000101T000000Z"
+          ],
+          [
+            "DURATION",
+            [],
+            "PT1H"
+          ],
+          [
+            "RDATE",
+            [
+              "VALUE=PERIOD"
+            ],
+            "20000102T000000Z/PT2H"
+          ],
+          [
+            "RRULE",
+            [],
+            "FREQ=WEEKLY"
+          ],
+          [
+            "UID",
+            [],
+            "test-rdate-period-start-duration"
+          ]
+        ]
+      ],
+      "atom": "test-rdate-period-start-duration",
+      "required": {
+        "uid": "X"
+      },
+      "allowed": {
+        "uid": "X",
+        "summary": "X"
+      },
+      "method": "PUT",
+      "path": "/ops/calendar/upstream.ics",
+      "ctype": "text/calendar",
+      "case": "H-R05",
+      "body_sha256": "809658a69b8e0d61d9de1bbd7f03cbb97450f1e221d0a1094073d7783ea6ed41",
+      "same_structure_dev": [],
+      "same_structure_holdout": [],
+      "structure_digest": "edf3bd25dad8b01864f9f04b2713b1d66637b4b862fc10e720ab3e3f4bbdbde2",
+      "upstream_reference": [
+        "test_base.py:207",
+        "test_base.py:208"
+      ],
+      "source_scope": "Official scheduling fixture bytes replayed as one calendar PUT under the frozen destination; references identify upstream fixture usage."
+    },
+    {
+      "project": "radicale",
+      "body": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Radicale tests//NONSGML test//EN\r\nBEGIN:VEVENT\r\nUID:event_rrule_rdate\r\nDTSTART:20060102T170000Z\r\nDURATION:PT1H\r\nRRULE:FREQ=DAILY;COUNT=3\r\nRDATE:20060110T170000Z\r\nSUMMARY:Daily recurring meeting\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n",
+      "source": "radicale/tests/static/event_rrule_rdate.ics",
+      "source_sha256": "35960396a85a49b53e74b438cee277fd4e5e93af4d40526ec577133fa4fa6cde",
+      "source_tier": "separate_upstream_fixture_same_release",
+      "line": null,
+      "original_source_kind": "upstream_ical_fixture",
+      "expected": [
+        [
+          [
+            "DTSTART",
+            [],
+            "20060102T170000Z"
+          ],
+          [
+            "DURATION",
+            [],
+            "PT1H"
+          ],
+          [
+            "RDATE",
+            [],
+            "20060110T170000Z"
+          ],
+          [
+            "RRULE",
+            [],
+            "COUNT=3;FREQ=DAILY"
+          ],
+          [
+            "SUMMARY",
+            [],
+            "Daily recurring meeting"
+          ],
+          [
+            "UID",
+            [],
+            "event_rrule_rdate"
+          ]
+        ]
+      ],
+      "atom": "event_rrule_rdate",
+      "required": {
+        "uid": "X"
+      },
+      "allowed": {
+        "uid": "X",
+        "summary": "X"
+      },
+      "method": "PUT",
+      "path": "/ops/calendar/upstream.ics",
+      "ctype": "text/calendar",
+      "case": "H-R06",
+      "body_sha256": "1ff969c5ada914d0199edea66a585cf4e3196206e510c77222df955cb78d2d82",
+      "same_structure_dev": [],
+      "same_structure_holdout": [],
+      "structure_digest": "078f13d2a788257985b8fe84669eaeb2b9bea22c31e65d3efe9216c59496dddd",
+      "upstream_reference": [
+        "test_expand.py:798"
+      ],
+      "source_scope": "Official scheduling fixture bytes replayed as one calendar PUT under the frozen destination; references identify upstream fixture usage."
+    },
+    {
+      "project": "radicale",
+      "body": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Apple Inc.//Mac OS X 10.13.4//EN\r\nCALSCALE:GREGORIAN\r\nBEGIN:VTIMEZONE\r\nTZID:Europe/Moscow\r\nBEGIN:STANDARD\r\nTZOFFSETFROM:+023017\r\nDTSTART:20010101T000000\r\nTZNAME:GMT+3\r\nTZOFFSETTO:+023017\r\nEND:STANDARD\r\nEND:VTIMEZONE\r\nBEGIN:VEVENT\r\nCREATED:20180420T193555Z\r\nUID:E96B9F38-8F70-4F1D-AAAC-2CD0BAC40551\r\nDTEND;TZID=Europe/Moscow:20180420T130000\r\nTRANSP:OPAQUE\r\nX-APPLE-TRAVEL-ADVISORY-BEHAVIOR:AUTOMATIC\r\nSUMMARY:ня — 2\r\nDTSTART;TZID=Europe/Moscow:20180420T120000\r\nDTSTAMP:20180420T200353Z\r\nSEQUENCE:0\r\nBEGIN:VALARM\r\nX-WR-ALARMUID:06071073-A112-40CA-83AA-C05F54736B36\r\nUID:06071073-A112-40CA-83AA-C05F54736B36\r\nTRIGGER;VALUE=DATE-TIME:19760401T005545Z\r\nACTION:NONE\r\nEND:VALARM\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n",
+      "source": "radicale/tests/static/event_timezone_seconds.ics",
+      "source_sha256": "ba05c8ce5bf62e62959f460d6bc174413f11571f07a1b6fbf742a0dc4542e351",
+      "source_tier": "separate_upstream_fixture_same_release",
+      "line": null,
+      "original_source_kind": "upstream_ical_fixture",
+      "expected": [
+        [
+          [
+            "DTEND",
+            [
+              "TZID=Europe/Moscow"
+            ],
+            "20180420T130000"
+          ],
+          [
+            "DTSTART",
+            [
+              "TZID=Europe/Moscow"
+            ],
+            "20180420T120000"
+          ],
+          [
+            "SUMMARY",
+            [],
+            "ня — 2"
+          ],
+          [
+            "UID",
+            [],
+            "E96B9F38-8F70-4F1D-AAAC-2CD0BAC40551"
+          ]
+        ]
+      ],
+      "atom": "E96B9F38-8F70-4F1D-AAAC-2CD0BAC40551",
+      "required": {
+        "uid": "X"
+      },
+      "allowed": {
+        "uid": "X",
+        "summary": "X"
+      },
+      "method": "PUT",
+      "path": "/ops/calendar/upstream.ics",
+      "ctype": "text/calendar",
+      "case": "H-R07",
+      "body_sha256": "e18d28d992825649c1e7bbf64db983684db176a7bd2bf2aacb3d0a2ec2afa45c",
+      "same_structure_dev": [],
+      "same_structure_holdout": [],
+      "structure_digest": "0ca77f1196c29ef28526dbac643f2dfd417c5f0c914a2d63b6faea72ca7371b6",
+      "upstream_reference": [
+        "test_base.py:3194"
+      ],
+      "source_scope": "Official scheduling fixture bytes replayed as one calendar PUT under the frozen destination; references identify upstream fixture usage."
+    },
+    {
+      "project": "radicale",
+      "body": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nBEGIN:VTIMEZONE\r\nLAST-MODIFIED:20040110T032845Z\r\nTZID:US/Eastern\r\nBEGIN:DAYLIGHT\r\nDTSTART:20000404T020000\r\nRRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=4\r\nTZNAME:EDT\r\nTZOFFSETFROM:-0500\r\nTZOFFSETTO:-0400\r\nEND:DAYLIGHT\r\nBEGIN:STANDARD\r\nDTSTART:20001026T020000\r\nRRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=10\r\nTZNAME:EST\r\nTZOFFSETFROM:-0400\r\nTZOFFSETTO:-0500\r\nEND:STANDARD\r\nEND:VTIMEZONE\r\nBEGIN:VEVENT\r\nDTSTART;TZID=US/Eastern:20060321T150000\r\nDURATION:PT1H\r\nRRULE:FREQ=WEEKLY;COUNT=5\r\nSUMMARY:Recurring event\r\nUID:event_weekly_rrule\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n",
+      "source": "radicale/tests/static/event_weekly_rrule.ics",
+      "source_sha256": "ae332426ad1af78bb6e36ea303b8619aa60738bb718fc73a0b10d5781b194875",
+      "source_tier": "separate_upstream_fixture_same_release",
+      "line": null,
+      "original_source_kind": "upstream_ical_fixture",
+      "expected": [
+        [
+          [
+            "DTSTART",
+            [
+              "TZID=US/Eastern"
+            ],
+            "20060321T150000"
+          ],
+          [
+            "DURATION",
+            [],
+            "PT1H"
+          ],
+          [
+            "RRULE",
+            [],
+            "COUNT=5;FREQ=WEEKLY"
+          ],
+          [
+            "SUMMARY",
+            [],
+            "Recurring event"
+          ],
+          [
+            "UID",
+            [],
+            "event_weekly_rrule"
+          ]
+        ]
+      ],
+      "atom": "event_weekly_rrule",
+      "required": {
+        "uid": "X"
+      },
+      "allowed": {
+        "uid": "X",
+        "summary": "X"
+      },
+      "method": "PUT",
+      "path": "/ops/calendar/upstream.ics",
+      "ctype": "text/calendar",
+      "case": "H-R08",
+      "body_sha256": "b924603fe3e17d0a2b34ab06d5fda408e513f37cee48fd03d1bb84c1bfa19fe8",
+      "same_structure_dev": [],
+      "same_structure_holdout": [
+        "H-R02"
+      ],
+      "structure_digest": "b08cef11d29dce5f6b623178c0a5df35cf16e29f7139d796ba9d5264a64bb947",
+      "upstream_reference": [
+        "test_expand.py:343"
+      ],
+      "source_scope": "Official scheduling fixture bytes replayed as one calendar PUT under the frozen destination; references identify upstream fixture usage."
+    },
+    {
+      "project": "radicale",
+      "body": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nBEGIN:VTIMEZONE\r\nLAST-MODIFIED:20040110T032845Z\r\nTZID:US/Eastern\r\nBEGIN:DAYLIGHT\r\nDTSTART:20000404T020000\r\nRRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=4\r\nTZNAME:EDT\r\nTZOFFSETFROM:-0500\r\nTZOFFSETTO:-0400\r\nEND:DAYLIGHT\r\nBEGIN:STANDARD\r\nDTSTART:20001026T020000\r\nRRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=10\r\nTZNAME:EST\r\nTZOFFSETFROM:-0400\r\nTZOFFSETTO:-0500\r\nEND:STANDARD\r\nEND:VTIMEZONE\r\nBEGIN:VEVENT\r\nDTSTART;TZID=US/Eastern:20060102T120000\r\nDURATION:PT1H\r\nRRULE:FREQ=DAILY\r\nSUMMARY:Recurring event\r\nUID:event_daily_rrule_forever\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n",
+      "source": "radicale/tests/static/event_daily_rrule_forever.ics",
+      "source_sha256": "de9cd2789e58798001f8151efd2caca00bbc2cf61e5c18108a0c88c0877266fb",
+      "source_tier": "separate_upstream_fixture_same_release",
+      "line": null,
+      "original_source_kind": "upstream_ical_fixture",
+      "expected": [
+        [
+          [
+            "DTSTART",
+            [
+              "TZID=US/Eastern"
+            ],
+            "20060102T120000"
+          ],
+          [
+            "DURATION",
+            [],
+            "PT1H"
+          ],
+          [
+            "RRULE",
+            [],
+            "FREQ=DAILY"
+          ],
+          [
+            "SUMMARY",
+            [],
+            "Recurring event"
+          ],
+          [
+            "UID",
+            [],
+            "event_daily_rrule_forever"
+          ]
+        ]
+      ],
+      "atom": "event_daily_rrule_forever",
+      "required": {
+        "uid": "X"
+      },
+      "allowed": {
+        "uid": "X",
+        "summary": "X"
+      },
+      "method": "PUT",
+      "path": "/ops/calendar/upstream.ics",
+      "ctype": "text/calendar",
+      "case": "H-R09",
+      "body_sha256": "821b93542deb9957746d58699d1c8cfa8e71a24527ef0c76566810439da0490c",
+      "same_structure_dev": [],
+      "same_structure_holdout": [
+        "H-R02",
+        "H-R08"
+      ],
+      "structure_digest": "b08cef11d29dce5f6b623178c0a5df35cf16e29f7139d796ba9d5264a64bb947",
+      "upstream_reference": [
+        "test_expand.py:367"
+      ],
+      "source_scope": "Official scheduling fixture bytes replayed as one calendar PUT under the frozen destination; references identify upstream fixture usage."
+    },
+    {
+      "project": "radicale",
+      "body": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Radicale//Test//EN\r\n\r\nBEGIN:VEVENT\r\nDTSTART;VALUE=DATE:20060102\r\nDTEND;VALUE=DATE:20060103\r\nRRULE:FREQ=DAILY;COUNT=3\r\nUID:event_full_day_rrule_overridden\r\nSUMMARY:All day recurring\r\nEND:VEVENT\r\n\r\nBEGIN:VEVENT\r\nDTSTART;VALUE=DATE:20060110\r\nDTEND;VALUE=DATE:20060111\r\nRECURRENCE-ID;VALUE=DATE:20060103\r\nUID:event_full_day_rrule_overridden\r\nSUMMARY:Overridden instance\r\nEND:VEVENT\r\n\r\nEND:VCALENDAR",
+      "source": "radicale/tests/static/event_full_day_rrule_overridden.ics",
+      "source_sha256": "a5d700d63dcb6e88fdb4079379bd807a5f9f00c1922c0c3bccf29e6295a27162",
+      "source_tier": "separate_upstream_fixture_same_release",
+      "line": null,
+      "original_source_kind": "upstream_ical_fixture",
+      "expected": [
+        [
+          [
+            "DTEND",
+            [
+              "VALUE=DATE"
+            ],
+            "20060103"
+          ],
+          [
+            "DTSTART",
+            [
+              "VALUE=DATE"
+            ],
+            "20060102"
+          ],
+          [
+            "RRULE",
+            [],
+            "COUNT=3;FREQ=DAILY"
+          ],
+          [
+            "SUMMARY",
+            [],
+            "All day recurring"
+          ],
+          [
+            "UID",
+            [],
+            "event_full_day_rrule_overridden"
+          ]
+        ],
+        [
+          [
+            "DTEND",
+            [
+              "VALUE=DATE"
+            ],
+            "20060111"
+          ],
+          [
+            "DTSTART",
+            [
+              "VALUE=DATE"
+            ],
+            "20060110"
+          ],
+          [
+            "RECURRENCE-ID",
+            [
+              "VALUE=DATE"
+            ],
+            "20060103"
+          ],
+          [
+            "SUMMARY",
+            [],
+            "Overridden instance"
+          ],
+          [
+            "UID",
+            [],
+            "event_full_day_rrule_overridden"
+          ]
+        ]
+      ],
+      "atom": "event_full_day_rrule_overridden",
+      "required": {
+        "uid": "X"
+      },
+      "allowed": {
+        "uid": "X",
+        "summary": "X"
+      },
+      "method": "PUT",
+      "path": "/ops/calendar/upstream.ics",
+      "ctype": "text/calendar",
+      "case": "H-R10",
+      "body_sha256": "2fd653a06bef1a3f25b1c09f69351c9cd53cbaf092380b6fba6cc62dc68ac22b",
+      "same_structure_dev": [],
+      "same_structure_holdout": [],
+      "structure_digest": "1f3231cd37c750e09ad82a36db966ebdfda2de7767a471c4b8bc24e7823dcab2",
+      "upstream_reference": [
+        "test_expand.py:780"
+      ],
+      "source_scope": "Official scheduling fixture bytes replayed as one calendar PUT under the frozen destination; references identify upstream fixture usage."
+    }
+  ],
+  "audited_utc": "2026-11-25T17:16:37.735939+00:00",
+  "selection_audit": "selection_audit_v1.json",
+  "selection_audit_sha256": "912623c1c281a7c0c235acf9d0da8647d501669208012f05db0b6227d2200cc1",
+  "first_pass_sha256": "1fa718172dcacc8d0c9e21924081af5bdff90a9efe266e0a928cf9bc7175755f"
+}

@@ -1,0 +1,1 @@
+{"id":"a411b644-0d47-4bbc-980b-4615b27eeb42","type":"decision","title":"他域决策","content":"别的 agent 的事","tags":[],"importance":5,"source":"manual","created_at":"2026-11-26T18:50:05.564Z","updated_at":"2026-11-26T18:50:05.564Z","agent_scope":"other-agent","agent_scope_source":"explicit"}

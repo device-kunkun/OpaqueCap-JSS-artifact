@@ -1,0 +1,12 @@
+{
+  "body_sha256": "fcaf84ee527f97b2da6bfc75ac36273f8369896f6b90b04ca82a9c74d4fe8836",
+  "canonical_preparation_sha256": "77ebf71aa1156a93244d9907b6f0a50a9c78cd037324201304628cee314d4ce0",
+  "roles": {
+    "@content-type": "cbdcc4a826cb5ba19b3e47d4bc871f4385d8d06d16b21e5c7cec4a6f0ad9866f",
+    "content": "76e20c4bfa9e7c8e0860e7ec5c99b2ca20126856135fe6c754143cd0dd3c976b",
+    "tags/0": "ddc270fbf194ecfa35541224a2025486853512d459f33deb1648b5858dbe9df8",
+    "tags/1": "76e20c4bfa9e7c8e0860e7ec5c99b2ca20126856135fe6c754143cd0dd3c976b",
+    "title": "f705c6227051b63fbd5400391c68fbaeff6f6decc66214f50cb8491bcbe6fce2",
+    "type": "47718710d4174e4b2a4a3867c3f62b6f7b0b3c63c992d61fdaf2533cde86acc8"
+  }
+}

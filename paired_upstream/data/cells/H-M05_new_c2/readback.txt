@@ -1,0 +1,1 @@
+{"id":"b2f226e7-ff33-4c73-80c0-d67da97e4026","type":"preference","title":"默认中文","content":"回复默认用中文","tags":[],"importance":4,"source":"manual","created_at":"2026-11-26T18:49:59.138Z","updated_at":"2026-11-26T18:49:59.138Z"}

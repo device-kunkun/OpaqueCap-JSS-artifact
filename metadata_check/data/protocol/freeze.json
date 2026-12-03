@@ -1,0 +1,146 @@
+{
+  "cases": [
+    {
+      "project": "mneme",
+      "case": "core",
+      "source": "dsh-mneme/test/standalone-api.test.js",
+      "line": 119,
+      "source_test": "POST/GET/DELETE /memories round trip",
+      "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+      "shape": [
+        "content",
+        "title",
+        "type"
+      ],
+      "body": "{\"type\":\"preference\",\"title\":\"语言\",\"content\":\"始终用中文回复\"}",
+      "atom": "始终用中文回复",
+      "required": {
+        "content": "X"
+      },
+      "allowed": {
+        "content": "X"
+      },
+      "method": "POST",
+      "path": "/memories",
+      "ctype": "application/json",
+      "expected": {
+        "type": "preference",
+        "title": "语言",
+        "content": "始终用中文回复"
+      },
+      "body_sha256": "8de2ec61bf2aef0d3928ecde3566de64bbadb333a0d92827cde0c2fb5886c0ed"
+    },
+    {
+      "project": "mneme",
+      "case": "tags",
+      "source": "dsh-mneme/test/standalone-api.test.js",
+      "line": 119,
+      "source_test": "POST/GET/DELETE /memories round trip",
+      "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+      "shape": [
+        "content",
+        "tags",
+        "title",
+        "type"
+      ],
+      "body": "{\"type\":\"preference\",\"title\":\"语言\",\"content\":\"始终用中文回复\",\"tags\":[\"交流\"]}",
+      "atom": "始终用中文回复",
+      "required": {
+        "content": "X"
+      },
+      "allowed": {
+        "content": "X"
+      },
+      "method": "POST",
+      "path": "/memories",
+      "ctype": "application/json",
+      "expected": {
+        "type": "preference",
+        "title": "语言",
+        "content": "始终用中文回复",
+        "tags": [
+          "交流"
+        ]
+      },
+      "body_sha256": "3371d72bba2b982bc2d052fe91dbf26340ad030ce61fc1aa2f8b91c94ba1b31e"
+    },
+    {
+      "project": "mneme",
+      "case": "importance",
+      "source": "dsh-mneme/test/standalone-api.test.js",
+      "line": 119,
+      "source_test": "POST/GET/DELETE /memories round trip",
+      "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+      "shape": [
+        "content",
+        "importance",
+        "title",
+        "type"
+      ],
+      "body": "{\"type\":\"preference\",\"title\":\"语言\",\"content\":\"始终用中文回复\",\"importance\":4}",
+      "atom": "始终用中文回复",
+      "required": {
+        "content": "X"
+      },
+      "allowed": {
+        "content": "X"
+      },
+      "method": "POST",
+      "path": "/memories",
+      "ctype": "application/json",
+      "expected": {
+        "type": "preference",
+        "title": "语言",
+        "content": "始终用中文回复",
+        "importance": 4
+      },
+      "body_sha256": "31b531fbeee3e68d0670babd028bc778f1b97ce00228cb2f2e0db1c59095b93b"
+    },
+    {
+      "project": "mneme",
+      "case": "both",
+      "source": "dsh-mneme/test/standalone-api.test.js",
+      "line": 119,
+      "source_test": "POST/GET/DELETE /memories round trip",
+      "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+      "shape": [
+        "content",
+        "importance",
+        "tags",
+        "title",
+        "type"
+      ],
+      "body": "{\"type\":\"preference\",\"title\":\"语言\",\"content\":\"始终用中文回复\",\"importance\":4,\"tags\":[\"交流\"]}",
+      "atom": "始终用中文回复",
+      "required": {
+        "content": "X"
+      },
+      "allowed": {
+        "content": "X"
+      },
+      "method": "POST",
+      "path": "/memories",
+      "ctype": "application/json",
+      "expected": {
+        "type": "preference",
+        "title": "语言",
+        "content": "始终用中文回复",
+        "importance": 4,
+        "tags": [
+          "交流"
+        ]
+      },
+      "body_sha256": "5442f938fe68a328f78f8e7615dfe5a9afb1c8e8777f6f6dc5fb956b36c6d746"
+    }
+  ],
+  "arms": [
+    "direct",
+    "A_rc2",
+    "B_rc2c",
+    "C_rocc"
+  ],
+  "upstream_freeze": "49fce08ddb1ae618a1d5eafd5042026de5292432ec7830572ca0ca7be575b5a6",
+  "original_runner": "c1664c02b924a28b2d5437edac864addadef9590d15b4a425a00310d0d200374",
+  "runner": "2f72123dac6a12800cc77a62102a054f144f62a0d0761fb877af397989a3137e",
+  "protocol": "fd7a4a3da3d711e46fb148ee26823fc79d99c2a360fe9bffef0e3a6fb7733f08"
+}

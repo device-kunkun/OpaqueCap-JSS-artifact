@@ -1,0 +1,1 @@
+{"id":"7038c59b-f15c-4889-9f75-36e69dde7868","type":"decision","title":"普通决策","content":"先做 A 再做 B","tags":[],"importance":5,"source":"manual","created_at":"2026-11-26T18:50:04.167Z","updated_at":"2026-11-26T18:50:04.167Z"}

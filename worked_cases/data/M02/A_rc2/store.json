@@ -1,0 +1,17 @@
+{
+  "query": "SELECT id, type, title, content, tags, importance FROM memories ORDER BY id",
+  "source_sha256": {
+    "memory.db": "f1c1d714b195aa1795c50ed2db1795613d868a07340cbf0b1a563384fdfebdcf",
+    "memory.db-wal": "3e797006b516d917d10cf1fd435dbdbd21413b48eb38d4eb7f5b2606248bd5e5"
+  },
+  "rows": [
+    {
+      "id": "cc156c86-05bb-4e1b-8e12-024b379b6f55",
+      "type": "project",
+      "title": "mneme",
+      "content": "v1 内容",
+      "tags": "[]",
+      "importance": 3
+    }
+  ]
+}

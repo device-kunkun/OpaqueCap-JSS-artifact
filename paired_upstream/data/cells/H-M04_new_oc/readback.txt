@@ -1,0 +1,1 @@
+{"id":"87aa301f-adcd-4ceb-a27b-335cf67c0f32","type":"decision","title":"核心决策","content":"选定 SQLite 单文件库","tags":[],"importance":5,"source":"manual","created_at":"2026-11-26T18:49:58.152Z","updated_at":"2026-11-26T18:49:58.152Z"}

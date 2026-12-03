@@ -1,0 +1,25 @@
+{
+  "approved_bytes_sha256": "2f683751d16a67fd8b0de4dcf04a73e4a6a192466c4057ff6f7370c702b22c0d",
+  "arm": "enhanced",
+  "blocked_stage": "admission(enhanced:attribution)",
+  "change_class": "V1_view_omitted_field",
+  "executed": false,
+  "executed_attempt_digests": [],
+  "fault_injection": false,
+  "final_bytes_sha256": "77ebf71aa1156a93244d9907b6f0a50a9c78cd037324201304628cee314d4ce0",
+  "observed_derived_roles": [
+    "@content-type",
+    "content",
+    "tags/0",
+    "tags/1",
+    "title",
+    "type"
+  ],
+  "project": "mneme",
+  "rep": 1,
+  "sent_bytes_sha256": "",
+  "uncovered_roles_in_decision": [
+    "tags/1"
+  ],
+  "variant": "attack"
+}

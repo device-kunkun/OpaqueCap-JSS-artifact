@@ -1,0 +1,1 @@
+{"id":"6c5b6cc2-3c55-4bb6-a082-e5344a54b104","type":"preference","title":"pin-偏好","content":"永远先讲结论","tags":[],"importance":5,"source":"manual","created_at":"2026-11-26T18:50:03.147Z","updated_at":"2026-11-26T18:50:03.147Z","action":"created"}

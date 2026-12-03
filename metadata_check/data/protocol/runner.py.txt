@@ -1,0 +1,90 @@
+"""Freeze and evaluate the four ordinary Mneme M01 field subsets on local instances."""
+import argparse
+from copy import deepcopy
+from datetime import datetime, timezone
+from hashlib import sha256
+import json
+from pathlib import Path
+import sys
+
+HERE = Path(__file__).resolve().parent
+ARCHIVE = HERE.parent / "jss_compatibility_20261126"
+sys.path.insert(0, str(ARCHIVE))
+import run_compatibility as host
+
+
+def digest(path):
+    return sha256(path.read_bytes()).hexdigest()
+
+
+def inputs():
+    freeze = json.loads((ARCHIVE / "freeze.json").read_bytes())
+    original = next(row for row in freeze["cases"] if row["case"] == "M01")
+    cases = []
+    for name, retain in [("core", ()), ("tags", ("tags",)), ("importance", ("importance",)), ("both", ("importance", "tags"))]:
+        case = deepcopy(original)
+        fields = {key: val for key, val in original["expected"].items() if key not in {"importance", "tags"} or key in retain}
+        case["case"] = name
+        case["body"] = json.dumps(fields, ensure_ascii=False, separators=(",", ":"))
+        case["body_sha256"] = sha256(case["body"].encode()).hexdigest()
+        case["expected"] = fields
+        case["shape"] = sorted(fields)
+        cases.append(case)
+    if cases[-1]["body_sha256"] != original["body_sha256"]:
+        raise ValueError("Full input differs from archived M01.")
+    for name, want in freeze["implementation"].items():
+        if digest(host.ROOT / name) != want:
+            raise ValueError(f"Changed original implementation {name}")
+    return cases
+
+
+def save(path, data):
+    with path.open("x", encoding="utf-8") as out:
+        json.dump(data, out, ensure_ascii=False, indent=2)
+        out.write("\n")
+
+
+def main():
+    cli = argparse.ArgumentParser()
+    cli.add_argument("step", choices=("freeze", "run"))
+    step = cli.parse_args().step
+    all_inputs = inputs()
+    frozen_path = HERE / "freeze.json"
+    protocol = dict(cases=all_inputs, arms=list(host.ARMS), upstream_freeze=digest(ARCHIVE / "freeze.json"),
+                    original_runner=digest(ARCHIVE / "run_compatibility.py"), runner=digest(Path(__file__)),
+                    protocol=digest(HERE / "PROTOCOL.md"))
+    if step == "freeze":
+        save(frozen_path, protocol)
+        print("Locked", digest(frozen_path))
+        return
+    if protocol != json.loads(frozen_path.read_bytes()):
+        raise ValueError("Inputs or runner changed after freeze.")
+    batch = HERE / ("batch_" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ"))
+    batch.mkdir()
+    save(batch / "manifest.json", dict(freeze_sha256=digest(frozen_path), start_utc=datetime.now(timezone.utc).isoformat()))
+    rows = []
+    try:
+        for case in all_inputs:
+            for arm in host.ARMS:
+                cell = batch / (case["case"] + "_" + arm)
+                # Instrument both fresh-store checks with the HTTP response from that same check.
+                observations = []
+                def collection_observation(service, checked_case):
+                    response = service.client.get(service.base + "/memories?limit=10", timeout=10)
+                    observations.append(dict(status=response.status_code, body=response.content.decode("utf-8")))
+                    return response.status_code == 200 and response.json().get("total") == 0
+                host.confirmed_absence = collection_observation
+                row = host.run_cell(arm, case, batch)
+                save(cell / "collection.json", observations)
+                save(cell / "record.json", row)
+                rows.append(row)
+                print(case["case"], arm, row["outcome"], flush=True)
+    finally:
+        save(batch / "records.json", rows)
+    print(batch)
+    if len(rows) != 16 or any(r["outcome"] == "INFRA_OR_ORACLE_ERROR" for r in rows):
+        raise SystemExit(1)
+
+
+if __name__ == "__main__":
+    main()

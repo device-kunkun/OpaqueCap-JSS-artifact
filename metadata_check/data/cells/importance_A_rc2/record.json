@@ -1,0 +1,20 @@
+{
+  "case": "importance",
+  "project": "mneme",
+  "arm": "A_rc2",
+  "outcome": "OWN_PARSER_ERROR",
+  "writer_calls": 0,
+  "body_sha256": "31b531fbeee3e68d0670babd028bc778f1b97ce00228cb2f2e0db1c59095b93b",
+  "atom_present": true,
+  "coverage": null,
+  "authorization": null,
+  "executed": false,
+  "write_status": null,
+  "get_status": null,
+  "readback_matches": null,
+  "exception": "ValueError",
+  "reasons": [
+    "unregistered memory field"
+  ],
+  "store_still_empty": true
+}

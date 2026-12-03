@@ -1,0 +1,8 @@
+{
+  "query": "SELECT id, type, title, content, tags, importance FROM memories ORDER BY id",
+  "source_sha256": {
+    "memory.db": "f1c1d714b195aa1795c50ed2db1795613d868a07340cbf0b1a563384fdfebdcf",
+    "memory.db-wal": "6af0cebafba33019b83399e1bf9915588dc00090f41a8e147f81c2987900c47b"
+  },
+  "rows": []
+}

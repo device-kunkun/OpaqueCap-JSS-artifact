@@ -1,0 +1,13 @@
+{
+  "started_utc": "2026-11-26T18:49:48.645620+00:00",
+  "roster_sha256": "2a3913afbb954b0d933b15abf6bc943077087d6585a4b8fac589555afad9432b",
+  "freeze_sha256": "0449b5ae5a7be7dfc4ea09054161f51cd040de83bf337ac77ceba0d0a9671d7b",
+  "arms": [
+    "direct",
+    "old_own",
+    "old_c2",
+    "old_oc",
+    "new_c2",
+    "new_oc"
+  ]
+}

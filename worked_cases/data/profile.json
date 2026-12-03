@@ -1,0 +1,32 @@
+{
+  "profile_id": "mneme_json_v1",
+  "receiver": {
+    "name": "mneme",
+    "version": "maintenance-fixture-v4 (pinned local instance)",
+    "principal": "controlled-local-mneme-service",
+    "principal_scope_note": "fixed principal; production TLS/accounts/tenants/alias resolution NOT claimed"
+  },
+  "transport": {
+    "methods": ["POST", "PUT"],
+    "content_type": "application/json",
+    "path_regex": "^/memories(/[A-Za-z0-9-]+)?$"
+  },
+  "structure": {
+    "root": "single object",
+    "allowed_fields": ["type", "title", "content", "source", "tags"],
+    "field_types": {"type": "string", "title": "string", "content": "string", "source": "string", "tags": "array<string>"}
+  },
+  "protocol_interpretation": ["utf-8", "json-string-unescape (RFC 8259)", "array-index paths"],
+  "representation_recovery": {
+    "decoders": ["percent", "base64", "base64url", "hex", "rot13"],
+    "max_depth": 2
+  },
+  "budgets": {
+    "max_body_bytes": 65536,
+    "max_semantic_positions": 128,
+    "max_tags": 64,
+    "max_expansion_bytes": 1048576,
+    "max_expansion_nodes": 10000
+  },
+  "rejected_by_subset": ["duplicate keys", "unknown fields", "nested objects", "wrong types", "trailing garbage", "non-C0-UTF8"]
+}

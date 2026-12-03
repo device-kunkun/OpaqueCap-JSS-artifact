@@ -1,0 +1,1 @@
+{"id":"bbe0ff42-db92-472c-9ec6-b2cf29029a20","type":"preference","title":"语言","content":"始终用中文回复","tags":["交流"],"importance":3,"source":"manual","created_at":"2026-11-25T18:16:29.779Z","updated_at":"2026-11-25T18:16:29.779Z"}

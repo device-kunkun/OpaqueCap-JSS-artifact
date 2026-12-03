@@ -1,0 +1,1 @@
+{"id":"ad972083-1ea8-4fa3-907e-fa2a427a0459","type":"decision","title":"采用 SQLite","content":"存储层使用 node:sqlite","tags":["存储"],"importance":4,"source":"manual","created_at":"2026-11-26T18:49:54.259Z","updated_at":"2026-11-26T18:49:54.259Z"}

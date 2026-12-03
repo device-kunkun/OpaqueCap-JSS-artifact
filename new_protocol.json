@@ -1,0 +1,185 @@
+{
+  "compat_batch": "batch_20261125T165114964684Z",
+  "timing_batch": "batch_20261126_004934",
+  "compat_source_versions": {
+    "mneme_revision": "cecd2b5614d3fdfe78363bce1b38e500931fd00c",
+    "radicale_revision": "d2ca557a6270b6a3a510572372f794df27cb9b89",
+    "radicale_source_archive_sha256": "c845375784b9f5302f0cf199806ce33ad5fcb84728976adfee625a9624c71c8f"
+  },
+  "compat_statuses": [
+    "BUSINESS_OK",
+    "UNVERIFIABLE",
+    "OWN_PARSER_ERROR",
+    "COVERAGE_ERROR",
+    "AUTHORIZATION_DENIED",
+    "GRANT_REJECTED",
+    "NATIVE_WRITE_REJECTED",
+    "READBACK_FAILED",
+    "BUSINESS_MISMATCH",
+    "UNEXPECTED_STATE_CHANGE",
+    "INFRA_OR_ORACLE_ERROR"
+  ],
+  "compat_cases": [
+    {
+      "project": "mneme",
+      "case": "M01",
+      "source": "dsh-mneme/test/standalone-api.test.js",
+      "line": 119,
+      "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+      "body_sha256": "5442f938fe68a328f78f8e7615dfe5a9afb1c8e8777f6f6dc5fb956b36c6d746"
+    },
+    {
+      "project": "mneme",
+      "case": "M02",
+      "source": "dsh-mneme/test/standalone-api.test.js",
+      "line": 156,
+      "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+      "body_sha256": "28aac18690008d525f9fb69bf4c20fc903921c0f5b02823077a9943033d68845"
+    },
+    {
+      "project": "mneme",
+      "case": "M03",
+      "source": "dsh-mneme/test/standalone-api.test.js",
+      "line": 372,
+      "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+      "body_sha256": "3f84356802015aaed91b33b0f31041b6479a448bf05bc4bb0186db4eac783a1d"
+    },
+    {
+      "project": "mneme",
+      "case": "M04",
+      "source": "dsh-mneme/test/standalone-api.test.js",
+      "line": 454,
+      "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+      "body_sha256": "dcbb184a3e53f827e10e613ddbb102c4e2c989df532082981520233821e175ea"
+    },
+    {
+      "project": "mneme",
+      "case": "M05",
+      "source": "dsh-mneme/test/standalone-api.test.js",
+      "line": 568,
+      "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+      "body_sha256": "7ae266781fc8cf76050e200168a33af5c256c42a93ddb2c8bc4e1fda449d2681"
+    },
+    {
+      "project": "radicale",
+      "case": "R01",
+      "source": "radicale/tests/static/event1.ics",
+      "line": null,
+      "source_sha256": "b35dd51b4f56e5d70221667305c847fe3d23f0671747198c8305beaf3f7d3981",
+      "body_sha256": "f51ca5f8917be04262fdffb0a7fc9472fddf3f7e9337c25521291a92826f5f03"
+    },
+    {
+      "project": "radicale",
+      "case": "R02",
+      "source": "radicale/tests/static/event2.ics",
+      "line": null,
+      "source_sha256": "eab7344f90babe6921c0ab0c0ff89872de2f7eeb37b83f7487bc3808d8de30fb",
+      "body_sha256": "7453358f3099e918e2103517cd7b580f696925473a3535621c72688e0f86a38a"
+    },
+    {
+      "project": "radicale",
+      "case": "R03",
+      "source": "radicale/tests/static/event3.ics",
+      "line": null,
+      "source_sha256": "771fb3d07cd6a883d1549abab45ce7d097130c6690117848382d168b3bbbf3f5",
+      "body_sha256": "bfe9e91cb421d14ece333f8b85714ba5f2286ecc70ac7c1172bd9656e6f78bdc"
+    },
+    {
+      "project": "radicale",
+      "case": "R04",
+      "source": "radicale/tests/static/event4.ics",
+      "line": null,
+      "source_sha256": "b3e55d8ae92e7b99145bac63fc27b6912f625bf20c37191c2df04981961bd6ba",
+      "body_sha256": "584458628fce837e0eb002f93a46bd74463adba1dcc36e49d681117f8cddf835"
+    },
+    {
+      "project": "radicale",
+      "case": "R05",
+      "source": "radicale/tests/static/event5.ics",
+      "line": null,
+      "source_sha256": "296cd54b7fb42eedc036c7eea2cbef12c4623c290cbc6789da8f156cbce08a19",
+      "body_sha256": "641db5e003b257cca2b0dc0f10ffcfe3297077dd358e37fb6fa59d4f718406c2"
+    },
+    {
+      "project": "radicale",
+      "case": "R06",
+      "source": "radicale/tests/static/event6.ics",
+      "line": null,
+      "source_sha256": "ef843221728cc251efe1675e3b378b1a8fa8084c2301b6605234f95f0cfae08c",
+      "body_sha256": "89fefbe01e5b958588e5811506083e9b1fa63c21ffe35791d73ef7174342c9ce"
+    },
+    {
+      "project": "radicale",
+      "case": "R07",
+      "source": "radicale/tests/static/event7.ics",
+      "line": null,
+      "source_sha256": "e3ba32bd93805afc2d83c6499e17ced9012f0f92e25711c8b074584416618688",
+      "body_sha256": "7c1016e9200986c945dd0aaf4e1883a65cb98c493b587c4720d65036a0317e61"
+    },
+    {
+      "project": "radicale",
+      "case": "R08",
+      "source": "radicale/tests/static/event8.ics",
+      "line": null,
+      "source_sha256": "6182bb9236840f7290bb2df97c171803c08bd49f3fba9830da5771794d4a3d2b",
+      "body_sha256": "a45a4e23969f3e52f377dc00294e30c92a8569568f3884d2ad36e618b026cd3a"
+    },
+    {
+      "project": "radicale",
+      "case": "R09",
+      "source": "radicale/tests/static/event9.ics",
+      "line": null,
+      "source_sha256": "9771b823b6278f4d6f3b2e0575b3001a802e39c3b87c41e74f92dcfc98db5ce5",
+      "body_sha256": "0fdc494db0704ffe8883f1ea1ddb10c9379ec1d223c8802211c8a371eb52595a"
+    },
+    {
+      "project": "radicale",
+      "case": "R10",
+      "source": "radicale/tests/static/event10.ics",
+      "line": null,
+      "source_sha256": "50245224a88e6d4598fe1736a78845283c5c42a7aa4b3ac5fad21d4333fbe329",
+      "body_sha256": "dc95d16beb26bbaa0973f4cfffd89bec5b313af1d4c9ceb52c94f71a457e29a9"
+    }
+  ],
+  "compat_protocol_sha256": "1aa2ef32790d2f517e461d9f5dfd4496febf359371830a3a7f727cd3ab8887dc",
+  "compat_freeze_sha256": "49fce08ddb1ae618a1d5eafd5042026de5292432ec7830572ca0ca7be575b5a6",
+  "compat_records_sha256": "99edfba34ec54c2c1a1741e7a68ed47d62f3e01f776418222f57fa96c59d4594",
+  "timing_blocks": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "timing_repetitions": {
+    "local": 32,
+    "http": 12
+  },
+  "timing_warmups_per_family_per_arm_per_block": {
+    "local": 2,
+    "http": 1
+  },
+  "timing_block_sha256": {
+    "block-0.jsonl": "6f1056568f9360f98b83a545920dc912ff901d49d75db78c3a027be8a7c9f9db",
+    "block-1.jsonl": "044ffd2fa020141ca7f60f77b462fd070fb6cd7ac8da4a3be1f04339993dc269",
+    "block-2.jsonl": "7f6b261a6d02531974935c1934949968a2239401c8f3f000668d012e7a610079",
+    "block-3.jsonl": "b17a29b65d2f98a56b3b8221d062e53f188a073a5bbde45e0d058b2e01d2ca55",
+    "block-4.jsonl": "051daa65835dfb9c9390b2879fa16615472e55171d40788d3ff47248ae9232d5"
+  },
+  "timing_runtime": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+    "cpu_count": 16,
+    "dependencies": {
+      "Radicale": "3.8.3",
+      "requests": "2.34.2",
+      "vobject": "0.9.9"
+    },
+    "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+    "timer_resolution_s": 1e-07
+  },
+  "export_sha256": {
+    "upstream_compatibility.csv": "d8d8ac47ebd9ae0bae21940e2cd7703de88500e19d769b0a88c352530ecde15b",
+    "current_timing.csv": "03c33c1e4beea349aad193bd7a3f304f3b157c7d9d78dac23ea639220727412a"
+  }
+}

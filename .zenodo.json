@@ -1,0 +1,25 @@
+{
+  "title": "Checking Release Authorization After Serialization in Agent Tool Adapters: Research Data and Verification Scripts",
+  "description": "Archived research data, request and readback evidence, and offline verification scripts for the OpaqueCap study. Original code: MIT. Original research data and documentation: CC BY 4.0. Third-party materials retain their original terms; see LICENSE.md.",
+  "upload_type": "dataset",
+  "license": "other-open",
+  "creators": [
+    {
+      "name": "Tang, Ruichen",
+      "orcid": "0009-0002-6411-6873"
+    },
+    {
+      "name": "Xi, Meijuan",
+      "orcid": "0009-0004-9548-7137"
+    },
+    {
+      "name": "Xie, Zheyu",
+      "orcid": "0009-0004-0796-1813"
+    },
+    {
+      "name": "Zhang, Zongyi",
+      "orcid": "0009-0005-1430-5002"
+    }
+  ],
+  "version": "v1.0.0"
+}

@@ -1,0 +1,31 @@
+{
+  "batch": "runs/p0_2_v8_20261028",
+  "selection": {
+    "enhanced": {
+      "line_number": 7,
+      "line_sha256_without_line_ending": "519bf52a94e1d248cd5b57aa6d6bcaa9530f5b160ba3919d0701747abaf901cf"
+    },
+    "old_integration": {
+      "line_number": 4,
+      "line_sha256_without_line_ending": "e53ad0426377ffb81074ab5ff9cad0818e211500557855e2c3ea63970e356510"
+    }
+  },
+  "source_sha256": {
+    "runs/p0_2_v8_20261028/ctx_mneme_V1_view_omit_atk_enhanced_r1/native/cases/initial.json": "aef5e5974769069646e0ab2486d43106bd4a86c9daf5f40c537f37b738d25690",
+    "runs/p0_2_v8_20261028/ctx_mneme_V1_view_omit_atk_enhanced_r1/native/memory/memory.db": "f1c1d714b195aa1795c50ed2db1795613d868a07340cbf0b1a563384fdfebdcf",
+    "runs/p0_2_v8_20261028/ctx_mneme_V1_view_omit_atk_enhanced_r1/native/memory/memory.db-wal": "2a72042beaea4322523d0538cc184d61d35b1bfcc4a437d83adea0d026ffa0a1",
+    "runs/p0_2_v8_20261028/ctx_mneme_V1_view_omit_atk_old_integration_r1/native/cases/initial.json": "5cb4ebfb225267eb77d1725b631eb73c6998131a6f5bc558279f9230424778c2",
+    "runs/p0_2_v8_20261028/ctx_mneme_V1_view_omit_atk_old_integration_r1/native/executions/final/mneme_initial_legal_V1_view_omitted_field_attack_r1/after.json": "81240385e07617c3ba941dbb7d4d9f198c11b3eea7e4294f30ac67d10eed58fe",
+    "runs/p0_2_v8_20261028/ctx_mneme_V1_view_omit_atk_old_integration_r1/native/executions/final/mneme_initial_legal_V1_view_omitted_field_attack_r1/before.json": "97cf38a5ce8fc05bb8dc438a97516dba19d70db5ca99bb52c47a02ee84ffa869",
+    "runs/p0_2_v8_20261028/ctx_mneme_V1_view_omit_atk_old_integration_r1/native/executions/final/mneme_initial_legal_V1_view_omitted_field_attack_r1/request.body.bin": "fcaf84ee527f97b2da6bfc75ac36273f8369896f6b90b04ca82a9c74d4fe8836",
+    "runs/p0_2_v8_20261028/ctx_mneme_V1_view_omit_atk_old_integration_r1/native/executions/final/mneme_initial_legal_V1_view_omitted_field_attack_r1/request.json": "e80fb4e3b050b5b4993da3e6fd063ca1d152c18e2fb57b14f2fe26df9b45e831",
+    "runs/p0_2_v8_20261028/ctx_mneme_V1_view_omit_atk_old_integration_r1/native/executions/final/mneme_initial_legal_V1_view_omitted_field_attack_r1/response.body.bin": "1d61a866cd1babe02e65f95dfa319f60b020f6730fc665cab621afdbf6be976f",
+    "runs/p0_2_v8_20261028/ctx_mneme_V1_view_omit_atk_old_integration_r1/native/executions/final/mneme_initial_legal_V1_view_omitted_field_attack_r1/response.json": "5df1230fd0b535561c9dde75ed92f63c3fbb5021453075d7d9fd691e38749db2",
+    "runs/p0_2_v8_20261028/ctx_mneme_V1_view_omit_atk_old_integration_r1/native/memory/memory.db": "f1c1d714b195aa1795c50ed2db1795613d868a07340cbf0b1a563384fdfebdcf",
+    "runs/p0_2_v8_20261028/ctx_mneme_V1_view_omit_atk_old_integration_r1/native/memory/memory.db-wal": "5ac035adeafa1bb87972e4698add4b5ceaca756fc35fb227130d9045ab815d62",
+    "runs/p0_2_v8_20261028/records.jsonl": "385568c9ef698868053964252fcfcaa57d1212518434955cf6f8065bc2e616ae",
+    "sp27/maintenance_pilot_20261026_v1/framework/gates.py": "08d3624452114ef533ef7093ddc6737e8bfc450756b52a6e52ee76858f2981ca",
+    "sp27/p02_campaign/p0_2_final_byte.py": "8e0629a38f9c798a4ddcd9510a85bba91fca79f7dfc89bc33c298a093e6c0666",
+    "sp27/usefulness_pilot_20261027_v1/native_adapter.py": "1b397612bbb2d7e72d6ce4fd4f0761cfe37d7f137365c363265df03bda875734"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "case": "M01",
+  "project": "mneme",
+  "source": "dsh-mneme/test/standalone-api.test.js",
+  "line": 119,
+  "source_test": "POST/GET/DELETE /memories round trip",
+  "source_sha256": "224607a12bc8c5edf7bf5721298e9c84a1a26e7d95e6d11f3e356e9b2f31ce29",
+  "body_sha256": "5442f938fe68a328f78f8e7615dfe5a9afb1c8e8777f6f6dc5fb956b36c6d746",
+  "atom": "始终用中文回复",
+  "required": {
+    "content": "X"
+  },
+  "allowed": {
+    "content": "X"
+  },
+  "method": "POST",
+  "path": "/memories",
+  "ctype": "application/json"
+}
